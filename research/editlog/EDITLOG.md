@@ -3273,3 +3273,39 @@ for Richard on 25 Nov as a probable superseded build safe to delete) is
 unchanged this run — not re-flagging it a second time absent new
 information. This is at least the forty-eighth calendar day with no draft
 produced since 13 October.
+
+
+---
+
+## DESIGNER run — 30 November 2026 — NOTHING TO DESIGN
+
+Read `attribute-brain/wiki/agents/content-designer.md` and `content/CLIENT.md`
+per the routine brief, carrying Richard's 13 October ruling forward: imagery
+comes from what is true before it comes from a model. Generate nothing — only
+draw figures from a draft's own `research/facts/` rows and list missing
+logos.
+
+Independently re-verified rather than trusted from the Monday commission
+write-up: `git fetch origin && git checkout -B main origin/main` landed clean
+at `53ffc33` (Commission Monday events track, 30 Nov), working tree clean,
+no stale local `main`. `ls content/drafts content/images` — neither exists.
+`ls research/facts/` — the same four rows behind the four published guides
+(`volunteer-toronto`, `soup-kitchen-volunteer-toronto`,
+`where-to-donate-books-toronto`, `where-to-donate-clothes-toronto`),
+unchanged since 9 Nov. A presence-only check found `DATABASE_URL`,
+`ANTHROPIC_API_KEY` and `RESEND_API_KEY` all absent from this session's
+environment. `curl -sS -m 10 -o /dev/null -w "%{http_code}"
+https://toronto-charities.ca/` returned `exit 56, "CONNECT tunnel failed,
+response 403"` (HTTP 000) — the same blanket egress block every stage has
+reproduced every weekday since 21 October (R-192).
+
+Checked the four live pieces in `content/published/` anyway: each still
+carries exactly one `.guide-figure` element, unchanged. No draft named any
+charity this cycle, so `content/images/PENDING.md` has nothing to list.
+
+No draft, no new facts rows, no file needing a change beyond this entry. Not
+re-raising R-192/R-170 separately — today's commission entry already
+reconfirmed R-192 and named 1 December as the next natural re-raise point;
+today, one day short of that, stays silent on it too.
+
+**Verdict: no drafts submitted this cycle — nothing to design.**
