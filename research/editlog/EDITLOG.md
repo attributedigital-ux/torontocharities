@@ -3309,3 +3309,55 @@ reconfirmed R-192 and named 1 December as the next natural re-raise point;
 today, one day short of that, stays silent on it too.
 
 **Verdict: no drafts submitted this cycle — nothing to design.**
+
+---
+
+## EDITOR gate run — 30 November 2026 — NOTHING TO REVIEW
+
+Fresh session, no memory of today's commissioning, writer or designer runs
+beyond what is written here. Read, in order: `attribute-brain/wiki/agents/
+content-editor.md` (including the EDITLOG write-back instruction),
+`wiki/standards/HOW_TO_WRITE.md`, `wiki/standards/EDITORIAL_PASS.md`,
+`RULINGS.md`, `torontocharities/content/CLIENT.md` (the brief and the five
+faults), and this file's own tail through today's WRITER and DESIGNER
+entries above.
+
+Independently re-verified rather than trusted from the earlier runs'
+write-up: `git fetch origin && git checkout -B main origin/main` landed
+clean at `44487e2` (Designer run 30 Nov), working tree clean, no stale
+local `main`. `ls content/` shows only `CLIENT.md`, `COMMISSIONS.md`,
+`EVIDENCE.md`, `QUEUE.md` and `published/` at the top level —
+`content/drafts/`, `content/approved/` and `content/images/` all still do
+not exist anywhere in the repo. A presence-only check found `DATABASE_URL`,
+`ANTHROPIC_API_KEY` and `RESEND_API_KEY` all absent from this session's
+environment. `curl -sS -m 10 -o /dev/null -w "%{http_code}"
+https://toronto-charities.ca/` returned `CONNECT tunnel failed, response
+403` (HTTP 000) — the same blanket egress block every stage has reproduced
+every weekday since 21 October (R-192), reproduced here independently
+rather than assumed. Cross-checked `attribute-brain/todo/toronto-
+charities.md` directly: R-192 (updated today by the writer run, forty-
+eighth calendar day blocked, next natural re-raise point named as 1
+December) and R-170 (category-mapping remap) both still open, unchanged;
+R-335 (Neon monthly compute) is a separate, already-open account-level
+item this run does not touch. Checked `content/QUEUE.md` directly: rows
+#6, #9 and #10 still read "blocked on egress/`DATABASE_URL`," unchanged.
+
+The only four pieces live anywhere in the repo — `volunteer-toronto`,
+`soup-kitchen-volunteer-toronto`, `where-to-donate-books-toronto`,
+`where-to-donate-clothes-toronto` — sit in `content/published/`, published
+before 13 October 2026, unchanged today and not this run's job to
+re-review absent a change. No file in `content/drafts/` to check a claim
+in against a `research/facts/` row, no internal or outbound link to curl,
+no heading list to read, no FAQ to measure, no `prose_gate.py` to run
+against, no verdict to record against a slug. The task's own instruction
+to "re-fetch at least five sources" and "curl every link" has nothing to
+run against today: the gate's job is the drafts that exist, not drafts
+that do not.
+
+**Verdict: nothing in `content/drafts/` — nothing to review, per the "Cost
+discipline" line in `content-editor.md`.** Not re-raising R-192/R-170
+separately — R-192's own 30 Nov writer-run update already reconfirmed the
+fault today and named 1 December, tomorrow, as the next natural re-raise
+point; a same-day second re-raise would be noise, and no push notification
+is warranted for an already-tracked, unchanged condition. This is at least
+the forty-ninth calendar day with no draft produced since 13 October.
