@@ -3,29 +3,31 @@
 Weekly tracks run on a schedule, not from this queue. The queue holds
 evergreen clusters only, `ready` since Richard said go on 13 Oct 2026.
 Head-term data: Ahrefs matching-terms, country CA, 13 Oct 2026 (terms=all).
-Score = volume ÷ (KD+1). Re-ranked 23 Nov 2026 against
+Score = volume ÷ (KD+1). Re-ranked 30 Nov 2026 against
 `research/ahrefs/clusters.json` (terms=questions pull, same eight seed
-keywords, seventh pull on this cache — 13 Oct all-terms, 19 Oct questions,
-26 Oct questions, 2 Nov questions, 9 Nov questions, 16 Nov questions, this
-one; see EVIDENCE.md) and against `content/published/` (live-guides check:
-WebFetch to `https://toronto-charities.ca/guides/` was attempted this run
-and failed with `getaddrinfo ENOTFOUND` — the same egress fault as every
-prior attempt, R-192, still open per `attribute-brain/todo/
-toronto-charities.md`; no `research/gsc/` snapshot exists either. "Published"
-below is read from the repo's own `content/published/*.json`, unchanged
-since 19 Oct, nothing has published since 13 Oct).
+keywords, eighth pull on this cache — 13 Oct all-terms, 19 Oct questions,
+26 Oct questions, 2 Nov questions, 9 Nov questions, 16 Nov questions, 23
+Nov questions, this one; see EVIDENCE.md) and against `content/published/`
+(live-guides check: WebFetch to `https://toronto-charities.ca/guides/` was
+attempted this run and failed with `getaddrinfo ENOTFOUND` — the same
+egress fault as every prior attempt, R-192, still open per
+`attribute-brain/todo/toronto-charities.md`; no `research/gsc/` snapshot
+exists either. "Published" below is read from the repo's own
+`content/published/*.json`, unchanged since 19 Oct, nothing has published
+since 13 Oct).
 
 No row's Status or Score changes this pull. Row #9's WINNABLE NOW call (2
-Nov live SERP re-check) is independently confirmed a fourth consecutive
+Nov live SERP re-check) is independently confirmed a fifth consecutive
 pull — its question-phrased exact-match keyword stays at difficulty 0 and
 volume 70 again. Row #4's difficulty-4 drift (first seen 9 Nov) is now
-settled through a third consecutive pull at the same number. One new item
-outside the table: "how to volunteer in toronto" (inside row #1/#3's fold,
-not its own row) jumped from difficulty 0 to 24 — the largest single-term
-drift this cache has logged — with no score or status consequence, since
-the published volunteer-toronto guide already covers it; see EVIDENCE.md
-for the full note and the reason it is flagged, not acted on. Rows #1, #5,
-#6, #8, #10 were not in today's seed keywords and stay as last ranked.
+settled through a fourth consecutive pull at the same number. "How to
+volunteer in toronto" (inside row #1/#3's fold, not its own row) held at
+difficulty 24 for a second consecutive pull, after 23 Nov's jump from 0 —
+not yet reverted. One new drift this pull: "where can i volunteer in
+toronto" (also inside row #1/#3's fold) moved from difficulty 18 to 22,
+breaking a five-pull hold — read as the same scoring noise already seen on
+this seed set, no score or status consequence; see EVIDENCE.md. Rows #1,
+#5, #6, #8, #10 were not in today's seed keywords and stay as last ranked.
 
 | # | Cluster (primary keyword) | Slug | Vol/mo | KD | Score | Status |
 |---|---|---|---|---|---|---|
@@ -44,9 +46,11 @@ for the full note and the reason it is flagged, not acted on. Rows #1, #5,
 
 No new cluster surfaced this pull: every question-phrased term under the
 eight seed keywords maps to a parent_topic already on this table (see
-clusters.json), the seventh pull running with this result. No row's status
-changed. Row #9 strengthened again (independent fourth confirmation of
+clusters.json), the eighth pull running with this result. No row's status
+changed. Row #9 strengthened again (independent fifth confirmation of
 WINNABLE NOW); row #4's KD4 drift (first seen 9 Nov) is settled at the same
-number for a third pull running; the "how to volunteer in toronto"
-difficulty jump (0 to 24, inside row #1/#3's fold) is this pull's one
-notable movement and changes no score or status (see EVIDENCE.md).
+number for a fourth pull running; "how to volunteer in toronto" held its
+23 Nov jump to difficulty 24 for a second pull (inside row #1/#3's fold);
+"where can i volunteer in toronto" (same fold) moved difficulty 18 to 22,
+breaking a five-pull hold. Neither changes a score or status (see
+EVIDENCE.md).
