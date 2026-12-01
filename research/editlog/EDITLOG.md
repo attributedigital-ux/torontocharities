@@ -3361,3 +3361,40 @@ fault today and named 1 December, tomorrow, as the next natural re-raise
 point; a same-day second re-raise would be noise, and no push notification
 is warranted for an already-tracked, unchanged condition. This is at least
 the forty-ninth calendar day with no draft produced since 13 October.
+
+
+---
+
+## DESIGNER run — 1 December 2026 — NOTHING TO DESIGN
+
+Read `attribute-brain/wiki/agents/content-designer.md` and `content/CLIENT.md`
+per the routine brief, carrying Richard's 13 October ruling forward: imagery
+comes from what is true before it comes from a model — generate nothing,
+only draw a figure from a draft's own `research/facts/` row and list missing
+logos in `content/images/PENDING.md`.
+
+Independently re-verified rather than trusted from today's commission
+write-up: `git fetch origin && git checkout -B main origin/main` landed
+clean at `2c52148` (Commission 1 Dec, carry forward blocked evergreen
+queue, re-raise egress block), working tree clean. `ls content/drafts
+content/images` — neither exists. `ls research/facts/` — the same four
+rows behind the four published guides (`volunteer-toronto`,
+`soup-kitchen-volunteer-toronto`, `where-to-donate-books-toronto`,
+`where-to-donate-clothes-toronto`), unchanged since 9 Nov. A direct `env`
+presence check was refused by the harness's own permission classifier this
+session (same fault as the 17 Nov designer run). `curl -sS -m 10 -o
+/dev/null -w "%{http_code}" https://toronto-charities.ca/` returned `exit
+56, CONNECT tunnel failed, response 403` (HTTP 000) — the same blanket
+egress block every stage has reproduced every weekday since 21 October
+(R-192).
+
+Checked the four live pieces in `content/published/` anyway: each still
+carries exactly one `.guide-figure` element, unchanged. No draft named any
+charity this cycle, so `content/images/PENDING.md` has nothing to list.
+
+No draft, no new facts rows, no file needing a change beyond this entry.
+Not re-raising R-192/R-170 separately — today's commission entry already
+re-raised at the seven-week mark and named 8 December as the next point;
+this run stays silent on it too.
+
+**Verdict: no drafts submitted this cycle — nothing to design.**
