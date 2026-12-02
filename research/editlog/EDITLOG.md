@@ -3496,3 +3496,37 @@ This is at least the fifty-second calendar day with no draft produced
 since 13 October. Not re-raising R-192/R-170 separately — today's
 commission already re-raised at the seven-week mark and named 8 December
 as the next point; a same-day second re-raise would be noise.
+
+
+---
+
+## DESIGNER run — 2 December 2026 — NOTHING TO DESIGN
+
+Read `attribute-brain/wiki/agents/content-designer.md` and `content/CLIENT.md`
+per the routine brief, carrying Richard's 13 October ruling forward: imagery
+comes from what is true before it comes from a model — generate nothing,
+only draw a figure from a draft's own `research/facts/` row and list missing
+logos in `content/images/PENDING.md`.
+
+Independently re-verified rather than trusted from today's writer entry:
+`git fetch origin && git checkout -B main origin/main` landed clean at
+`b3cd773` (Writer run 2 Dec, egress still blocked), working tree clean.
+`ls content/drafts content/images` — neither exists. `ls research/facts/`
+— the same four rows behind the four published guides
+(`volunteer-toronto`, `soup-kitchen-volunteer-toronto`,
+`where-to-donate-books-toronto`, `where-to-donate-clothes-toronto`),
+unchanged since 9 Nov. `curl -sS -m 10 -o /dev/null -w "%{http_code}"
+https://toronto-charities.ca/` returned `exit 56, "CONNECT tunnel failed,
+response 403"` (`HTTP 000`) — the same blanket egress block every stage
+has reproduced every weekday since 21 October (R-192).
+
+Checked the four live pieces in `content/published/` anyway:
+`grep -c guide-figure` on each returns exactly 1, unchanged.
+
+No draft was submitted this cycle, so there is no `research/facts/` row
+to draw a figure from and no draft naming a charity to list in
+`content/images/PENDING.md`. No file needs a change beyond this entry.
+Not re-raising R-192/R-170 separately — the 1 December commission already
+re-raised at the seven-week mark and named 8 December as the next point.
+
+**Verdict: no drafts submitted this cycle — nothing to design.**
