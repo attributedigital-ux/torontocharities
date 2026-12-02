@@ -3444,3 +3444,55 @@ separately — today's commission run already re-raised at the seven-week
 mark and named 8 December as the next point; a same-day second re-raise
 would be noise. This is at least the fifty-first calendar day with no
 draft produced since 13 October.
+
+
+---
+
+## WRITER run — 2 December 2026 — NOTHING DRAFTED
+
+Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+`content/COMMISSIONS.md` (today's commission: no fixed-track issue due,
+Wednesday being neither Monday nor Friday; #9 `donate-furniture-toronto`,
+#10 `donate-hair-toronto` and #6
+`volunteer-opportunities-toronto-students` carried forward unchanged,
+still blocked), `content/CLIENT.md`'s brief, the five faults and the "What
+we do not know yet" section naming this exact fault, this file's own tail
+through today's commission entry, and `attribute-brain/wiki/standards/
+HOW_TO_WRITE.md`, `RULINGS.md`, `GUIDE_ARTICLE_SPEC.md`, `COPY_STANDARD.md`,
+`CONTENT_THINKING.md`, `RESEARCH_RULES.md`, `BANNED_WORDS.md`, per the
+routine brief.
+
+Independently re-verified rather than trusted from the commission's own
+write-up: `git fetch origin && git checkout -B main origin/main` landed
+clean at `e3c49fe` (today's commissioning run), working tree clean, no
+stale local `main`, same for `attribute-brain` at `ec4e3f8`. `curl -sS -m
+10 -o /dev/null -w "%{http_code}" https://toronto-charities.ca/` returned
+`exit 56, "CONNECT tunnel failed, response 403"` (`HTTP 000`); the same
+refusal reproduced against two unrelated hosts (`example.com`,
+`www.google.com`), confirming this session has no general web egress at
+all, not a site-specific block — the identical destination refusal logged
+every weekday session since 21 October (R-192). An `env` presence check
+found `DATABASE_URL`, `ANTHROPIC_API_KEY` and `RESEND_API_KEY` all absent
+from this session. `ls content/drafts content/approved content/images` —
+none of the three exist. Cross-checked `attribute-brain/todo/
+toronto-charities.md` directly: R-192 and R-170 both still open,
+unchanged; R-335 (Neon monthly compute) remains a separate,
+already-open account-level item this run does not touch. `content/
+QUEUE.md` rows #6, #9 and #10 still read "blocked on egress/
+`DATABASE_URL`," unchanged since the 30 November researcher pull.
+
+No fixed-track commission was due today, and the three carried-forward
+evergreen commissions (#6, #9, #10) were already fully re-detailed in
+prior sessions (25-26 Nov) and remain blocked on the identical fault.
+Every charity named in any of the three would need its slug confirmed
+against the live sitemap before linking (per this routine's own hard
+rule and `CLIENT.md`'s fifth fault: no profile link guessed) and donate-
+furniture/donate-hair both need a pickup/condition rule sourced to the
+charity's own page (Category B, `RESEARCH_RULES.md`) — neither route has
+a cached or remembered substitute, and per `content-writer.md`'s own hard
+rule a claim without a facts row does not ship. Nothing was drafted.
+
+This is at least the fifty-second calendar day with no draft produced
+since 13 October. Not re-raising R-192/R-170 separately — today's
+commission already re-raised at the seven-week mark and named 8 December
+as the next point; a same-day second re-raise would be noise.
