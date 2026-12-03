@@ -1,35 +1,36 @@
-# Commissions — 2 December 2026 (Wednesday)
+# Commissions — 3 December 2026 (Thursday)
 
-Written by the editor, commissioning run. Wednesday is not a fixed-track day
+Written by the editor, commissioning run. Thursday is not a fixed-track day
 per `CLIENT.md` (Monday is events, Friday is news); on other days the brief
 calls for one or two guides from the queue.
 
 ## Connectivity, checked this session
 
-Independently re-verified rather than trusted from the 1 December entry:
+Independently re-verified rather than trusted from the 2 December entry:
 `git fetch origin && git checkout -B main origin/main` (routine startup rule)
-landed clean at `d8d0992` (1 Dec editor gate), working tree clean, no stale
-local `main`. `curl -sS -m 10 -o /dev/null -w "%{http_code}"
-https://toronto-charities.ca/` returned `CONNECT tunnel failed, response 403`
-(exit 56, HTTP 000) — the agent proxy's own report names it
-`connect_rejected`, a destination refusal, not a timeout — the identical
-blanket block logged every weekday session since 21 October (R-192). A
-presence-only check found `DATABASE_URL`, `ANTHROPIC_API_KEY` and
-`RESEND_API_KEY` all absent from this session's environment — the
-events-table/DB fallback route is equally closed. `ls content/drafts
-content/approved content/images` — none of the three exist anywhere in the
-repo.
+landed clean at `c88b309` (2 Dec editor gate) in this repo and `b1b8063`
+(fleet: 2026-12-03 morning) in `attribute-brain`, working tree clean in both,
+no stale local `main`. An `env` presence check found `DATABASE_URL`,
+`ANTHROPIC_API_KEY` and `RESEND_API_KEY` all absent from this session.
+`curl -sS -m 10 -o /dev/null -w "%{http_code}" https://toronto-charities.ca/`
+returned exit 56, `CONNECT tunnel failed, response 403` (HTTP 000); the same
+refusal reproduced against two unrelated hosts (`example.com`,
+`www.google.com`) — a blanket proxy block, not a site-specific one, the
+identical `connect_rejected` shape logged every weekday session since 21
+October (R-192). `ls content/drafts content/approved content/images` — none
+of the three exist anywhere in the repo.
 
 Checked `attribute-brain/todo/toronto-charities.md` directly: R-192
 (egress/`DATABASE_URL`) and R-170 (category mapping) both still open,
-unchanged since 1 December. R-335 (Neon monthly compute) remains a separate
+unchanged since 2 December. R-335 (Neon monthly compute) remains a separate
 account-level item this run does not touch. `attribute-brain/raw/` has
 nothing dated after 27 November naming this site. `research/EVIDENCE.md`
-(still the 30 November pull, eighth on this cache) and `content/QUEUE.md` are
-unchanged since the 1 December commission — no new cluster, no status
-change, no genuine gap.
+(still the 30 November pull, eighth on this cache) and `content/QUEUE.md`
+are unchanged since the 1 December commission — no new cluster, no status
+change, no genuine gap. `wiki/clients/toronto-charities.md` is also
+unchanged (still dated 16 Oct, parked) — nothing new there either.
 
-This is day 50 since the last live publish (13 October 2026 to 2 December
+This is day 51 since the last live publish (13 October 2026 to 3 December
 2026), per `research/editlog/EDITLOG.md`'s unbroken run of "NOTHING
 DRAFTED"/"NOTHING TO REVIEW" entries.
 
@@ -39,10 +40,11 @@ Today is neither Monday nor Friday, so no events or news issue is due. The
 queue's only ready clusters (#6, #9, #10) are already fully detailed and
 carried forward below, unchanged and still blocked; per `EVIDENCE.md`'s 30
 November pull (no new gap, no new parent_topic outside the existing rows,
-still the most recent researcher evidence), there is no fourth candidate to
-commission from the queue today. Writing a fresh commission for an
-already-fully-detailed, still-undraftable cluster would be ceremony, not a
-brief the writer could act on differently from yesterday's.
+still the most recent researcher evidence, unchanged since 1 December),
+there is no fourth candidate to commission from the queue today. Writing a
+fresh commission for an already-fully-detailed, still-undraftable cluster
+would be ceremony, not a brief the writer could act on differently from
+yesterday's.
 
 ## Carried forward, not re-detailed today (standing evergreen commissions, still blocked)
 
@@ -95,7 +97,7 @@ would only extend a backlog that already cannot be drafted.
 
 ## What the last ten EDITLOG entries say the writer keeps getting wrong
 
-Checked `research/editlog/EDITLOG.md`'s tail through the 1 December editor
+Checked `research/editlog/EDITLOG.md`'s tail through the 2 December editor
 gate run. Every entry since 2 November is a WRITER/DESIGNER/GATE run finding
 nothing to review, because nothing has drafted since 13 October — there is
 no new prose fault to add this run. The standing lessons remain the five
@@ -112,7 +114,7 @@ unchanged since the 25-27 November gate runs.
 
 ## Standing rules for every commission above
 
-Unchanged since 4 November-2 December, restated once rather than per brief:
+Unchanged since 4 November-3 December, restated once rather than per brief:
 - `CLIENT.md`'s five faults (invented reader beliefs, unsourced
   superlatives, invented numbers/comparisons, FAQ-restating H2s, unchecked
   claims about our own site) apply directly.
@@ -141,12 +143,12 @@ open gap is the same operational blocker, not a judgement call.
 
 **Not re-raising R-192 (egress/`DATABASE_URL`) today.** The 1 December
 commission already re-raised it in full at the seven-week mark and brought
-the next natural re-raise point forward to **8 December**, six days out.
+the next natural re-raise point forward to **8 December**, five days out.
 Nothing has changed in that window — same destination refusal on `curl`,
-same three absent credentials, same empty `content/drafts/` — so a second
-write-up two days later would be noise, not new evidence. The decision
-remains Richard's and still binary: general web egress for this session
-type, or `DATABASE_URL` provisioned to it, or both.
+same three absent credentials, same empty `content/drafts/` — so a third
+write-up this week would be noise, not new evidence. The decision remains
+Richard's and still binary: general web egress for this session type, or
+`DATABASE_URL` provisioned to it, or both.
 
 One item carried from the 25-27 November gate runs, not an escalation:
 `origin/static-rebuild` (54 commits, forked and last dated 13 October) sits
