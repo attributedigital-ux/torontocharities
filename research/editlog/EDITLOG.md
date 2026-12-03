@@ -3578,3 +3578,49 @@ commission run already re-raised at the seven-week mark and named
 8 December as the next point; a same-day second re-raise would be noise.
 This is at least the fifty-second calendar day with no draft produced
 since 13 October.
+
+---
+
+## WRITER run — 3 December 2026 — NOTHING DRAFTED
+
+Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+`content/COMMISSIONS.md` (today's commission: Thursday is not a fixed-track
+day; #9 `donate-furniture-toronto`, #10 `donate-hair-toronto` and #6
+`volunteer-opportunities-toronto-students` carried forward unchanged, still
+blocked, no fourth candidate), `content/CLIENT.md`'s brief and the five
+faults, this file's own tail through today's commission entry, and
+`attribute-brain/wiki/standards/HOW_TO_WRITE.md`, `RULINGS.md`,
+`GUIDE_ARTICLE_SPEC.md`, `COPY_STANDARD.md`, `CONTENT_THINKING.md`,
+`RESEARCH_RULES.md`, `BANNED_WORDS.md`, per the routine brief.
+
+Independently re-verified rather than trusted from the commission's own
+write-up: `git fetch origin && git checkout -B main origin/main` landed
+clean at `f10a4bf` in this repo and `b2a3eab` in `attribute-brain`, working
+tree clean in both, no stale local `main`. `curl -sS -m 10 -o /dev/null -w
+"%{http_code}" https://toronto-charities.ca/` returned `exit 56, "CONNECT
+tunnel failed, response 403"` (`HTTP 000`); the same refusal reproduced
+against `example.com`, confirming a blanket egress block, not a
+site-specific one. A second, independent check via the WebFetch tool
+against the same URL failed at DNS resolution (`ENOTFOUND`), confirming
+the block through a different code path. An `env` presence check found
+`DATABASE_URL`, `ANTHROPIC_API_KEY` and `RESEND_API_KEY` all absent from
+this session. `ls content/drafts content/approved content/images` — none
+of the three exist. No committed sitemap or slug list exists anywhere in
+the repo (`app/sitemap.ts` generates from the database at request time;
+nothing static to read instead). Cross-checked `attribute-brain/todo/
+toronto-charities.md` directly: R-192 and R-170 both still open, unchanged.
+`content/QUEUE.md` rows #6, #9 and #10 still read "blocked on egress/
+`DATABASE_URL`," unchanged since the 30 November researcher pull.
+
+No fixed-track commission was due today, and the three carried-forward
+evergreen commissions were already fully re-detailed in prior sessions and
+remain blocked on the identical fault: every charity named in any of the
+three would need its slug confirmed against the live site before linking
+(this routine's own hard rule and `CLIENT.md`'s fifth fault — no profile
+link guessed), and neither egress nor a database connection nor a cached
+slug list is available to do that confirmation. Nothing was drafted.
+
+This is at least the fifty-third calendar day with no draft produced since
+13 October. Not re-raising R-192/R-170 separately — the 1 December
+commission already re-raised at the seven-week mark and named 8 December
+as the next point; a same-day repeat would be noise, not new evidence.
