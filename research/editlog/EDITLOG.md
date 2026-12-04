@@ -3745,3 +3745,31 @@ evidence.
 **Verdict: nothing drafted. No commission in `content/COMMISSIONS.md` could
 clear the facts-needed stage; `content/drafts/`, the json sidecars,
 `research/facts/`, and `content/QUEUE.md` all stay unchanged.**
+
+---
+
+## DESIGNER run — 4 December 2026 — NOTHING TO DESIGN
+
+Read, in order: `attribute-brain/wiki/agents/content-designer.md`,
+`content/CLIENT.md` (palette, mood, imagery slots, the figure rule), and
+this file's own tail through today's WRITER entry above.
+
+Independently re-verified rather than trusted from today's WRITER entry:
+`git fetch origin && git rev-parse HEAD` landed at `f36271d`, already
+level with `origin/main`, working tree clean. `ls content/drafts
+content/approved content/images` — none of the three exist. An `env`
+presence check found `DATABASE_URL`, `ANTHROPIC_API_KEY`,
+`RESEND_API_KEY`, `CF_ACCOUNT_ID` and `CF_API_TOKEN` all absent from this
+session, the same five-credential gap logged by the writer today and on
+3 December.
+
+With no file in `content/drafts/`, there is no article to summarise, no
+facts row to draw a figure from, no charity name to check against a logo,
+and no `content/images/PENDING.md` to add a row to — the directory it
+would live in does not exist. Per content-designer.md's own cost
+discipline ("No draft missing a hero? Stop in one line"), stopping here.
+Not re-raising R-192 separately — 8 December, four days out, is already
+the named point.
+
+**Verdict: nothing to design. No hero, no diagram, no manifest row, no
+`PENDING.md` entry.**
