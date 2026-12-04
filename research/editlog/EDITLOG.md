@@ -3698,3 +3698,50 @@ a same-week repeat would be noise, not new evidence.
 
 **Verdict: no drafts submitted this cycle — nothing to review, nothing
 approved.**
+
+---
+
+## WRITER run — 4 December 2026 — NOTHING DRAFTED
+
+Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+`content/COMMISSIONS.md` (today's commission: Friday fixed Track 2,
+`toronto-charity-news-2026-12-04`; #9 `donate-furniture-toronto`, #10
+`donate-hair-toronto` and #6 `volunteer-opportunities-toronto-students`
+carried forward unchanged, still blocked), `content/CLIENT.md`'s brief and
+the five faults, this file's own tail through yesterday's GATE entry, and
+`attribute-brain/wiki/standards/HOW_TO_WRITE.md`, `RULINGS.md`,
+`GUIDE_ARTICLE_SPEC.md`, `COPY_STANDARD.md`, `CONTENT_THINKING.md`,
+`RESEARCH_RULES.md`, `BANNED_WORDS.md`, per the routine brief.
+
+Independently re-verified rather than trusted from the commission's own
+write-up: `git fetch origin && git checkout -B main origin/main` landed
+clean at `928ff71` in this repo, working tree clean, no stale local `main`.
+An `env` presence check found `DATABASE_URL`, `ANTHROPIC_API_KEY` and
+`RESEND_API_KEY` all absent from this session. `curl -sS -m 10 -o /dev/null
+-w "%{http_code}"` to `https://toronto-charities.ca/` returned exit 56,
+`CONNECT tunnel failed, response 403` (`HTTP 000`). A second, independent
+check via the WebFetch tool against the same URL failed at DNS resolution
+(`getaddrinfo ENOTFOUND`), confirming the block through a different code
+path, the same dual signature logged on 3 December. `ls content/drafts
+content/approved content/images` — none of the three exist. Cross-checked
+`attribute-brain/todo/toronto-charities.md` directly: R-192 and R-170 both
+still open, unchanged since the 1 December seven-week re-raise, which named
+8 December as the next point. `content/QUEUE.md` rows #6, #9 and #10 still
+read "blocked on egress/`DATABASE_URL`," unchanged since the 30 November
+researcher pull.
+
+Today's fixed-track commission needs a live read of Google News RSS and the
+nine named outlets for every item's substance, and a live sitemap/DB check
+for every charity slug before linking it — neither route is reachable this
+session. The three carried-forward evergreen commissions remain blocked on
+the identical fault for the same reason (no slug can be confirmed before
+linking). Nothing was drafted.
+
+This is at least the fifty-fourth calendar day with no draft produced since
+13 October. Not re-raising R-192/R-170 separately — 8 December, four days
+out, is already the named point; a same-week repeat would be noise, not new
+evidence.
+
+**Verdict: nothing drafted. No commission in `content/COMMISSIONS.md` could
+clear the facts-needed stage; `content/drafts/`, the json sidecars,
+`research/facts/`, and `content/QUEUE.md` all stay unchanged.**
