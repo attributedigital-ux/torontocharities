@@ -3887,3 +3887,49 @@ separately — 8 December, tomorrow, is already the named re-raise point.
 
 **Verdict: nothing to design. No figure, no `PENDING.md` entry, no
 commit beyond this log line.**
+
+---
+
+## GATE run — 7 December 2026 — NOTHING TO REVIEW
+
+Fresh session, no memory of writing any draft, per content-editor.md's own
+"always a different session than the writer" rule. Read, in order:
+`attribute-brain/wiki/agents/content-editor.md` (including the EDITLOG
+write-back instruction), `wiki/standards/HOW_TO_WRITE.md`,
+`EDITORIAL_PASS.md`, `RULINGS.md` (head), `content/CLIENT.md` (the five
+faults, the category-link restriction) and this file's own tail, including
+today's WRITER and DESIGNER entries above.
+
+Independently re-verified rather than trusted from those two entries:
+`ls content/drafts content/approved content/images` — none of the three
+exist. `curl -m 10 https://toronto-charities.ca/` returned `000`/`CONNECT
+tunnel failed, response 403`; the agent-proxy's own report names it
+`connect_rejected`, a destination refusal, not a timeout — the identical
+signature logged every session since 21 October. An `env` presence check
+found `DATABASE_URL`, `ANTHROPIC_API_KEY` and `RESEND_API_KEY` all absent,
+matching today's writer and designer entries. Cross-checked
+`attribute-brain/todo/toronto-charities.md` directly: R-192 (egress/
+`DATABASE_URL`) and R-170 (category mapping) both still open, last updated
+2026-12-07 and 2026-10-13 respectively; R-193 and R-213 (Neon quota) both
+closed 2026-11-05 and not reopened. `git status` clean, `HEAD` level with
+`origin/main` at `c29aab0`.
+
+With no file in `content/drafts/`, there is nothing to check against
+`research/facts/`, no claim to verify, no internal or outbound link to
+curl, no heading list to read, no FAQ to word-count, and no file to run
+`prose_gate.py` against. Nothing moved to `content/approved/`. Per
+content-editor.md's own cost discipline ("Nothing in `content/drafts/`?
+Stop in one line"), stopping here.
+
+This is at least the fifty-seventh calendar day with no writer output
+since 13 October. Not re-raising R-192 separately — the writer's own
+2026-12-01 entry named 8 December, tomorrow, as the next re-raise point,
+and today's confirmation (egress still `connect_rejected`, credentials
+still absent, R-192/R-170 unchanged) is additive evidence for that point,
+not a new one. The 1 December push notification already reached Richard
+with this same decision; a second one six days before the named check-in
+would be noise, not news.
+
+**Verdict: nothing to review. Zero drafts checked, zero links curled, zero
+claims verified, zero files moved to `content/approved/`. Nothing for
+Richard beyond what R-192/R-170 already carry.**
