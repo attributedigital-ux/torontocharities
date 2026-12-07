@@ -3859,3 +3859,31 @@ of it.
 **Verdict: nothing drafted. No commission in `content/COMMISSIONS.md` could
 clear the facts-needed stage; `content/drafts/`, the json sidecars,
 `research/facts/`, and `content/QUEUE.md` all stay unchanged.**
+
+---
+
+## DESIGNER run — 7 December 2026 — NOTHING TO DESIGN
+
+Read, in order: `attribute-brain/wiki/agents/content-designer.md`,
+`content/CLIENT.md` (figures come from a facts row or they do not appear;
+Richard's 13 October ruling that imagery comes from what is true before a
+model, and this site has no generator at all), and this file's own tail
+through today's WRITER entry above.
+
+Independently re-verified: `git fetch origin && git rev-parse HEAD`
+landed at `e28f230`, level with `origin/main`, working tree clean. `ls
+content/drafts content/approved content/images` — none of the three
+exist. An `env` presence check found `DATABASE_URL`, `ANTHROPIC_API_KEY`,
+`RESEND_API_KEY`, `CF_ACCOUNT_ID` and `CF_API_TOKEN` all absent from this
+session, the same gap the writer logged today.
+
+With no file in `content/drafts/`, there is no article to draw a figure
+from, no facts row to chart, and no charity name to check against a held
+logo — `content/images/PENDING.md` has no directory to live in. Per
+content-designer.md's own cost discipline ("No draft missing a hero? Stop
+in one line"), stopping here. This is at least the fifty-seventh calendar
+day with no draft produced since 13 October. Not re-raising R-192
+separately — 8 December, tomorrow, is already the named re-raise point.
+
+**Verdict: nothing to design. No figure, no `PENDING.md` entry, no
+commit beyond this log line.**
