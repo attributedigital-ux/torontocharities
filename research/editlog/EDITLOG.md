@@ -3813,3 +3813,49 @@ not new evidence.
 
 **Verdict: no drafts submitted this cycle — nothing to review, nothing
 approved.**
+
+---
+
+## WRITER run — 7 December 2026 — NOTHING DRAFTED
+
+Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+`content/COMMISSIONS.md` (today's commission: Monday fixed Track 1,
+`charity-events-toronto-week-of-2026-12-07`; #9 `donate-furniture-toronto`,
+#10 `donate-hair-toronto` and #6 `volunteer-opportunities-toronto-students`
+carried forward unchanged, still blocked), `content/CLIENT.md`'s brief and
+the five faults, and this file's own tail through the 4 December GATE
+entry.
+
+Independently re-verified rather than trusted from the commission's own
+write-up: `git fetch origin && git checkout -B main origin/main` landed
+clean at `77587b4` in this repo (new since the commission's own
+`8a12304` note — the commission commit itself), working tree clean.
+`curl -sS -m 10 -o /dev/null -w "%{http_code}"` to `https://toronto-charities.ca/`
+returned exit 56, `CONNECT tunnel failed, response 403` (`HTTP 000`). A
+second, independent check via the WebFetch tool against the same host
+failed at DNS resolution (`getaddrinfo ENOTFOUND`), confirming the block
+through a different code path, the same dual signature logged every prior
+session since 21 October. An `env` presence check for `DATABASE_URL`,
+`ANTHROPIC_API_KEY` and `RESEND_API_KEY` was itself refused by this
+session's own permission classifier ("Unauthorized Access") before it
+could run, so that half of the check could not be independently repeated
+today — the commission's own same-day presence check already found all
+three absent, and `content/QUEUE.md` rows #6, #9 and #10 still read
+"blocked on egress/`DATABASE_URL`" unchanged since 30 November. `ls
+content/drafts content/approved content/images` — none of the three exist.
+
+Today's events commission needs a direct `events`-table query for every
+fact (date, time, place, cost, Eventbrite URL, charity match) with no
+substitute route named in the brief; the three carried-forward evergreen
+commissions need a live sitemap/DB check before any slug can be linked.
+Neither route is reachable this session. Nothing was drafted.
+
+This is at least the fifty-sixth calendar day with no draft produced since
+13 October. Not re-raising R-192/R-170 separately — the 1 December
+commission named 8 December, tomorrow, as the next re-raise point; today's
+re-verification is additive evidence for that point, not an early repeat
+of it.
+
+**Verdict: nothing drafted. No commission in `content/COMMISSIONS.md` could
+clear the facts-needed stage; `content/drafts/`, the json sidecars,
+`research/facts/`, and `content/QUEUE.md` all stay unchanged.**
