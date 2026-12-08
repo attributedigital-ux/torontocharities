@@ -3933,3 +3933,37 @@ would be noise, not news.
 **Verdict: nothing to review. Zero drafts checked, zero links curled, zero
 claims verified, zero files moved to `content/approved/`. Nothing for
 Richard beyond what R-192/R-170 already carry.**
+
+---
+
+## DESIGNER run — 8 December 2026 — NOTHING TO DESIGN
+
+Read, in order: `attribute-brain/wiki/agents/content-designer.md`,
+`content/CLIENT.md`, and this file's own tail through yesterday's
+Editor-GATE entry.
+
+Independently re-verified today rather than trusted from yesterday's log:
+`git fetch origin && git rev-parse HEAD` landed at `ad9aff4`, level with
+`origin/main`, working tree clean. `ls content/drafts content/approved
+content/images` — none of the three exist. `env` presence check found
+`DATABASE_URL`, `ANTHROPIC_API_KEY` and `RESEND_API_KEY` all absent. A
+direct `curl -m 8` to `https://example.com` and `https://www.google.com`
+(neither is this site, so the test isn't specific to it) both returned
+`connect_rejected`/403 from the agent proxy — the same destination refusal
+logged every session since 21 October.
+
+With no file in `content/drafts/`, there is no article to draw a figure
+from (Richard's 13 October ruling: a figure must trace to a facts row that
+exists, and no facts row exists without a draft to hold it), and no
+charity name to check against a held logo, so `content/images/PENDING.md`
+has no directory to live in. Per content-designer.md's own cost
+discipline ("No draft missing a hero? Stop in one line"), stopping here.
+
+Today, 8 December, is the re-raise point the 1 December commission named;
+today's commission (`ad9aff4`) already re-raised R-192 in full with this
+same independent confirmation, and set the next re-raise point at 15
+December. Not duplicating that escalation here or pushing a second
+notification — one already covers today's decision point.
+
+**Verdict: nothing to design. No figure, no `PENDING.md` entry, no commit
+beyond this log line.**
