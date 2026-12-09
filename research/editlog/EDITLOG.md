@@ -4052,3 +4052,49 @@ Commission run already carries the decision point.
 
 **Verdict: nothing to design. No figure, no `PENDING.md` entry, no commit
 beyond this log line.**
+
+---
+
+## GATE run — 9 December 2026 — NOTHING TO REVIEW
+
+Fresh session, no memory of writing any draft, per content-editor.md's own
+"always a different session than the writer" rule. Read, in order:
+`attribute-brain/wiki/agents/content-editor.md` (including the EDITLOG
+write-back instruction), `wiki/standards/HOW_TO_WRITE.md`,
+`EDITORIAL_PASS.md`, `RULINGS.md` (head), `content/CLIENT.md` (the five
+faults, the category-link restriction) and this file's own tail, including
+yesterday's Commission, Designer and Editor-GATE entries and today's
+Designer entry above.
+
+Independently re-verified rather than trusted from those entries: `git
+fetch origin && git checkout -B main origin/main` landed clean at
+`39a8aff`, level with `origin/main`. `ls content/drafts content/approved
+content/images` — none of the three exist. `curl -sS -m 10 -o /dev/null
+-w "%{http_code}"` to `https://toronto-charities.ca/` returned exit 56,
+`CONNECT tunnel failed, response 403` (`HTTP 000`) — a destination
+refusal, not a timeout, the identical signature logged every session
+since 21 October. An `env` presence check for `DATABASE_URL`,
+`ANTHROPIC_API_KEY` and `RESEND_API_KEY` found all three absent, matching
+today's Designer entry. Cross-checked `attribute-brain/todo/
+toronto-charities.md` directly: R-192 (egress/`DATABASE_URL`) and R-170
+(category mapping) both still open, unchanged since 8 December's
+Commission run, which already set the next re-raise point at 15 December.
+
+With no file in `content/drafts/`, there is nothing to check against
+`research/facts/`, no claim to re-fetch sources for, no internal or
+outbound link to curl, no heading list to read, no FAQ to word-count, and
+no file to run `prose_gate.py` against. Nothing moved to
+`content/approved/`. Per content-editor.md's own cost discipline
+("Nothing in `content/drafts/`? Stop in one line"), stopping here.
+
+This is at least the fifty-ninth calendar day with no writer output since
+13 October. Not re-raising R-192/R-170 separately — 8 December's
+Commission run already re-raised R-192 in full and set the next re-raise
+point at 15 December, six days out; today's confirmation (identical
+egress refusal, identical absent credentials, R-192/R-170 unchanged) is
+additive evidence for that point, not a new one. No push notification
+sent for this alone, same reasoning as yesterday's Designer entry.
+
+**Verdict: nothing to review. Zero drafts checked, zero links curled, zero
+claims verified, zero files moved to `content/approved/`. Nothing for
+Richard beyond what R-192/R-170 already carry.**
