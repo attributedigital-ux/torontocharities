@@ -4133,3 +4133,59 @@ additive evidence for the 15 December point, not a new one.
 
 **Verdict: nothing to design. No figure drawn, no `PENDING.md` entry, no
 image touched, no file in `content/drafts/` to act on.**
+
+---
+
+## GATE run — 10 December 2026 — NOTHING TO REVIEW
+
+Fresh session, no memory of writing any draft, per content-editor.md's own
+"always a different session than the writer" rule. Read, in order:
+`attribute-brain/wiki/agents/content-editor.md` (including the EDITLOG
+write-back instruction), `wiki/standards/HOW_TO_WRITE.md`,
+`EDITORIAL_PASS.md`, `RULINGS.md`, `content/CLIENT.md` (the five faults —
+unsourced superlatives, invented beliefs about the reader, invented
+numbers/comparisons, unchecked claims about our own site, FAQ-restating
+H2s — and the category-link restriction, R-170) and this file's own tail,
+including today's Commission entry and yesterday's Designer/Gate entries
+above.
+
+Independently re-verified rather than trusted from those entries: `git
+fetch origin && git checkout -B main origin/main` landed clean at
+`760b7b0` (10 Dec Designer run) in this repo and `209c392` in
+`attribute-brain`, both working trees clean. `ls content/drafts
+content/approved content/images` — none of the three exist. `curl -sS -m
+10 -o /dev/null -w "HTTP:%{http_code} exit:%{exitcode}"` to
+`https://toronto-charities.ca/` returned exit 56, `CONNECT tunnel failed,
+response 403` (HTTP 000); the agent proxy's own diagnostic confirmed this
+as `connect_rejected` — "this session's network settings don't allow this
+host" — a destination refusal, not a timeout, the identical signature
+logged every session since 21 October. A presence check for
+`DATABASE_URL`, `ANTHROPIC_API_KEY` and `RESEND_API_KEY` found all three
+absent, matching today's Commission and Designer entries. Cross-checked
+`attribute-brain/todo/toronto-charities.md` directly: R-192 (egress/
+`DATABASE_URL`) and R-170 (category mapping) both still open, with no new
+update entry since 7 December on R-192's own ledger — the same
+record-keeping gap today's Commission run already flagged ("[NEEDS
+RICHARD / FLAG: the 15 December re-raise date may not be on the record it
+is meant to live on]"). Not re-verifying that flag a second time today;
+nothing has changed since the Commission run found it a few hours earlier
+in the same day.
+
+With no file in `content/drafts/`, there is nothing to check against
+`research/facts/`, no claim to re-fetch sources for, no internal or
+outbound link to curl, no heading list to read, no FAQ to word-count, and
+no file to run `prose_gate.py` against. Nothing moved to
+`content/approved/`. Per content-editor.md's own cost discipline
+("Nothing in `content/drafts/`? Stop in one line"), stopping here.
+
+This is at least the sixtieth calendar day with no writer output since 13
+October. Today is five days short of the 15 December point named (with the
+record gap noted above) by the 8 December Commission run; today's
+confirmation is additive evidence for that point, not a new one. No push
+notification sent for this alone — today's Commission run already raised
+the one open item (the record-keeping gap) that is new, and nothing has
+changed since.
+
+**Verdict: nothing to review. Zero drafts checked, zero links curled, zero
+claims verified, zero files moved to `content/approved/`. Nothing for
+Richard beyond what today's Commission run and R-192/R-170 already carry.**
