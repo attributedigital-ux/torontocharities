@@ -4236,3 +4236,38 @@ of it.
 **Verdict: nothing drafted. No commission in `content/COMMISSIONS.md` could
 clear the facts-needed stage; `content/drafts/`, the json sidecars,
 `research/facts/`, and `content/QUEUE.md` all stay unchanged.**
+
+---
+
+## Designer run — 11 December 2026 — NOTHING TO DESIGN
+
+Fresh session. Read `attribute-brain/wiki/agents/content-designer.md` (the
+imagery-comes-from-what-is-true ruling, 13 October 2026) and
+`content/CLIENT.md`, plus this file's own tail through today's Writer
+entry above.
+
+Independently re-verified rather than trusted from that entry: `git fetch
+origin && git checkout -B main origin/main` landed clean at `15ba355`
+(today's Writer commit) in this repo and at `9f5e4da` in `attribute-brain`,
+both working trees clean. `ls content/drafts content/approved
+content/images` — none of the three exist. `curl -sS -m 10 -o /dev/null -w
+"%{http_code}"` to `https://toronto-charities.ca/` got `CONNECT tunnel
+failed, response 403` (HTTP 000), the same destination refusal logged
+every session since 21 October. An `env` presence check for
+`DATABASE_URL`, `ANTHROPIC_API_KEY` and `RESEND_API_KEY` found all three
+absent. Cross-checked `attribute-brain/todo/toronto-charities.md`
+directly: R-192 and R-170 both still open; the most recent entries point
+to 15 December as the next re-raise point, four days away — today is not
+that point and nothing has changed since yesterday's Writer confirmation
+to justify an early repeat.
+
+With no file in `content/drafts/`, there is no article to summarise, no
+hero prompt to derive, no fact to draw a figure from, and no charity name
+to check against a held logo, so `content/images/PENDING.md` has no
+directory to live in. Per content-designer.md's own cost discipline ("No
+draft missing a hero? Stop in one line"), stopping here. Not re-raising
+R-192/R-170 separately or pushing a notification — today's check is
+additive evidence for the 15 December point, not a new one.
+
+**Verdict: nothing to design. No figure drawn, no `PENDING.md` entry, no
+image touched, no file in `content/drafts/` to act on.**
