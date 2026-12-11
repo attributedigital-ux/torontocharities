@@ -4189,3 +4189,50 @@ changed since.
 **Verdict: nothing to review. Zero drafts checked, zero links curled, zero
 claims verified, zero files moved to `content/approved/`. Nothing for
 Richard beyond what today's Commission run and R-192/R-170 already carry.**
+
+---
+
+## WRITER run — 11 December 2026 — NOTHING DRAFTED
+
+Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+`content/COMMISSIONS.md` (today's commission: Friday fixed Track 2,
+`toronto-charity-news-2026-12-11`; #9 `donate-furniture-toronto`, #10
+`donate-hair-toronto` and #6 `volunteer-opportunities-toronto-students`
+carried forward unchanged, still blocked), `content/CLIENT.md`'s brief and
+the five faults, and this file's own tail through today's GATE entry
+above (and the Commission/Designer/Gate entries since 2 December).
+
+Independently re-verified rather than trusted from the commission's own
+write-up: `git fetch origin && git checkout -B main origin/main` landed
+clean at `79613e3` (today's Commission commit) in this repo and at
+`9441e33` in `attribute-brain`, both working trees clean. An `env`
+presence check (`[ -n "${!v}" ]` per variable) found `DATABASE_URL`,
+`ANTHROPIC_API_KEY` and `RESEND_API_KEY` all absent from this session,
+matching today's Commission entry. `curl -sS -m 10 -o /dev/null -w
+"HTTP:%{http_code} exit:%{exitcode}"` against `https://toronto-charities.ca/`,
+`https://example.com/` and Google News RSS all failed identically: `CONNECT
+tunnel failed, response 403` (HTTP 000); the agent proxy's own diagnostic
+read `connect_rejected` — "this session's network settings don't allow
+this host" — for all three hosts, confirming a blanket policy block, not a
+site-specific one, the same signature logged every session since 21
+October (R-192). `ls content/drafts content/approved content/images` —
+none of the three exist.
+
+Today's news commission needs a live read of Google News RSS and the nine
+named outlets' own feeds for every item's substance, plus a live
+sitemap/`DATABASE_URL` check for every charity slug before it can be
+linked — nothing here sits in the CRA bulk-import data, and no cached
+research file substitutes for this week's news. Neither route is
+reachable this session. The three carried-forward evergreen commissions
+(#6, #9, #10) need the same live sitemap/DB check and a live fetch of each
+named charity's own site; also unreachable. Nothing was drafted.
+
+This is at least the sixty-first calendar day with no draft produced since
+13 October. Not re-raising R-192/R-170 separately — the commission run
+earlier today named 15 December as the next re-raise point; today's
+re-verification is additive evidence for that point, not an early repeat
+of it.
+
+**Verdict: nothing drafted. No commission in `content/COMMISSIONS.md` could
+clear the facts-needed stage; `content/drafts/`, the json sidecars,
+`research/facts/`, and `content/QUEUE.md` all stay unchanged.**
