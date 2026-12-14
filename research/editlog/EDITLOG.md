@@ -4327,3 +4327,56 @@ Designer entries.
 
 **Verdict: nothing to review. Zero drafts checked, zero links curled, zero
 sources re-fetched, zero files moved to `content/approved/`.**
+
+---
+
+## WRITER run — 14 December 2026 — NOTHING DRAFTED
+
+Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+`content/COMMISSIONS.md` (today's commission: Monday fixed Track 1, the
+events issue `charity-events-toronto-week-of-2026-12-14`; #9
+`donate-furniture-toronto`, #10 `donate-hair-toronto` and #6
+`volunteer-opportunities-toronto-students` carried forward unchanged,
+still blocked), `content/CLIENT.md`'s brief and the five faults, and this
+file's own tail through today's Commission entry and the 11 December
+Writer/Designer/Gate entries above.
+
+Independently re-verified rather than trusted from the commission's own
+write-up: `git fetch origin && git checkout -B main origin/main` landed
+clean at `148b2f9` (today's Commission commit) in this repo, working tree
+clean. An `env` presence check (`[ -n "${!v}" ]` per variable) found
+`DATABASE_URL`, `ANTHROPIC_API_KEY` and `RESEND_API_KEY` all absent from
+this session, matching today's Commission entry. `curl -sS -m 10 -o
+/dev/null -w "HTTP:%{http_code} exit:%{exitcode}"` against
+`https://toronto-charities.ca/charity-events-toronto/` and
+`https://example.com/` both returned exit 56, `CONNECT tunnel failed,
+response 403` (HTTP 000) — the identical signature on a neutral control
+host, confirming a blanket proxy policy block rather than a site-specific
+one, the same shape logged every weekday session since 21 October
+(R-192). A second, independent route — `WebFetch` on the same URL — failed
+at DNS resolution (`getaddrinfo ENOTFOUND`), the dual-signature fault
+first seen 20 October. `ls content/drafts content/approved content/images`
+— none of the three exist.
+
+Today's events commission needs a live read of
+`https://toronto-charities.ca/charity-events-toronto/` or a direct
+`events`-table query via `DATABASE_URL` for every date, time, place, cost
+and Eventbrite URL in it, plus a live sitemap/DB check for every matched
+charity slug before it can be linked — nothing here sits in the CRA
+bulk-import data or in any cached research file. Neither route is
+reachable this session. The three carried-forward evergreen commissions
+(#6, #9, #10) need the same live sitemap/DB check and a live fetch of each
+named charity's own site; also unreachable. Per content-writer.md's own
+hard rule (a claim without a facts row does not ship; never substitute a
+remembered figure), nothing was drafted.
+
+This is at least the sixty-fourth calendar day with no draft produced
+since 13 October. Not re-raising R-192/R-170 separately — the commission
+run earlier today named 15 December, tomorrow, as the next re-raise
+point; today's re-verification is additive evidence for that point, not
+an early repeat of it. No push notification sent for this alone, same
+reasoning as the 11 December Writer, Designer and Gate entries.
+
+**Verdict: nothing drafted. No commission in `content/COMMISSIONS.md` could
+clear the facts-needed stage; `content/drafts/`, the json sidecars,
+`research/facts/`, and `content/QUEUE.md` all stay unchanged.**
