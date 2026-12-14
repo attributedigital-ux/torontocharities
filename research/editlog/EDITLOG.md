@@ -4420,3 +4420,56 @@ December re-raise point, not a new one.
 
 **Verdict: nothing to design. No figure drawn, no `PENDING.md` entry, no
 image touched, no file in `content/drafts/` to act on.**
+
+---
+
+## GATE run — 14 December 2026 — NOTHING TO REVIEW
+
+Fresh session, no memory of writing any draft, per content-editor.md's own
+"always a different session than the writer" rule. Read, in order:
+`attribute-brain/wiki/agents/content-editor.md` (including the EDITLOG
+write-back instruction), `wiki/standards/HOW_TO_WRITE.md`,
+`EDITORIAL_PASS.md`, `attribute-brain/RULINGS.md` (tail — nothing new
+bearing on this site), `content/CLIENT.md` (the five faults earlier
+editors kept catching and the category-link restriction, R-170), and this
+file's own tail, including today's Commission, Writer ("NOTHING DRAFTED")
+and Designer ("NOTHING TO DESIGN") entries above.
+
+Independently re-verified rather than trusted from those entries: `git
+fetch origin && git checkout -B main origin/main` landed clean at
+`54eec51` (today's Designer commit), working tree clean. `ls content/drafts
+content/approved content/images` — none of the three exist. An `env`
+presence check found `DATABASE_URL`, `ANTHROPIC_API_KEY`, `RESEND_API_KEY`
+and `RESEND_WEBHOOK_SECRET` all absent, matching today's Commission, Writer
+and Designer entries. `curl -sS -m 10` against `https://toronto-charities.ca/`
+and a neutral control host (`https://example.com/`) both returned exit 56,
+`CONNECT tunnel failed, response 403` (HTTP 000); the agent proxy's own
+diagnostic read `connect_rejected` ("this session's network settings don't
+allow this host") for both — a blanket policy block, not a site-specific
+one, the identical signature logged every weekday session since 21
+October. Cross-checked `attribute-brain/todo/toronto-charities.md` directly:
+R-192 (egress/`DATABASE_URL`) and R-170 (category mapping) both still
+open, unchanged since the dates cited in prior entries; the 15 December
+re-raise point named by the 11/14 December Commission runs is tomorrow,
+not today.
+
+With no file in `content/drafts/`, there is nothing to check against
+`research/facts/`, no claim to re-fetch sources for, no internal or
+outbound link to curl, no category-page restriction to enforce (only
+`/category/social-services/` is verified correct until R-170's remap
+runs), no heading list to read, no FAQ to word-count, and no file to run
+`prose_gate.py` against. Nothing moved to `content/approved/`. Per
+content-editor.md's own cost discipline ("Nothing in `content/drafts/`?
+Stop in one line"), stopping here.
+
+This is at least the sixty-fourth calendar day with no draft produced
+since 13 October. Not re-raising R-192/R-170 separately — today's
+Commission, Writer and Designer runs already re-confirmed both and hold
+the 15 December re-raise point; this GATE run's confirmation (identical
+egress refusal, identical absent credentials, R-192/R-170 unchanged,
+`content/drafts/` still absent) is additive evidence for that point, not
+a new one. No push notification sent for this alone, same reasoning as
+today's Writer and Designer entries.
+
+**Verdict: nothing to review. Zero drafts checked, zero links curled, zero
+sources re-fetched, zero files moved to `content/approved/`.**
