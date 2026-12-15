@@ -4473,3 +4473,64 @@ today's Writer and Designer entries.
 
 **Verdict: nothing to review. Zero drafts checked, zero links curled, zero
 sources re-fetched, zero files moved to `content/approved/`.**
+
+---
+
+## WRITER run — 15 December 2026 — NOTHING DRAFTED
+
+Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+`content/COMMISSIONS.md` (today's commissioning run: #9
+`donate-furniture-toronto` and #10 `donate-hair-toronto` re-detailed in
+full for 15 December, #6
+`volunteer-opportunities-toronto-students` carried forward unchanged, all
+three still named blocked), `content/QUEUE.md` (re-ranked 14 Dec, no row's
+status changed), `content/CLIENT.md`'s brief, the five faults and the
+category-page restriction (R-170), this file's own tail through today's
+Commission entry and the 14 December Writer/Designer/Gate entries above,
+`attribute-brain/wiki/standards/HOW_TO_WRITE.md`, then
+`attribute-brain/RULINGS.md` (tail — nothing new names this site, its
+writer brief or its cannibalisation map).
+
+Independently re-verified rather than trusted from the commission's own
+write-up: `git fetch origin && git checkout -B main origin/main` landed
+clean at `f3c92bc` (today's Commission commit) in this repo and at
+`ab386b9` in `attribute-brain`, working tree clean in both. An `env`
+presence check (`[ -n "${!v}" ]` per variable) found `DATABASE_URL`,
+`ANTHROPIC_API_KEY`, `RESEND_API_KEY` and `RESEND_WEBHOOK_SECRET` all
+absent from this session, matching today's Commission entry. `curl -sS -m
+10 -o /dev/null -w "HTTP:%{http_code} exit:%{exitcode}"` against
+`https://toronto-charities.ca/profile/test/` and a neutral control host
+(`https://example.com/`) both returned exit 56, `CONNECT tunnel failed,
+response 403` (HTTP 000); the agent proxy's own diagnostic read
+`connect_rejected` ("this session's network settings don't allow this
+host") for both — the identical blanket-policy signature logged every
+weekday session since 21 October (R-192), not a site-specific fault.
+`ls content/drafts content/approved content/images` — none of the three
+exist.
+
+Both of today's commissioned clusters need a live fetch of each named
+charity's own donation page (pickup/drop-off terms, condition
+requirements, tax-receipt terms for #9; minimum length, grey/treated-hair
+policy, mail-in-versus-in-person and the named recipient group for #10)
+plus a live sitemap/DB check of every charity slug before it can be
+linked — none of this sits in the CRA bulk-import data or in any cached
+research file, and per content-writer.md's own hard rule a claim without
+a facts row does not ship and a slug is never guessed. Neither route is
+reachable this session. The carried-forward #6 needs the same live fetch
+and slug check. Per the same hard rule (never substitute a remembered
+figure), nothing was drafted: no `content/drafts/<slug>.html`, no json
+sidecar, and no `research/facts/<slug>.md` row for any of the three.
+
+This is at least the sixty-fifth calendar day with no draft produced
+since 13 October. Not re-raising R-192/R-170 separately — today's
+Commission run already re-raised R-192 in full as the named point for 15
+December; this entry's re-verification (identical egress refusal,
+identical absent credentials) is additive evidence for that point, not a
+new one. No push notification sent for this alone, same reasoning as the
+14 December Writer, Designer and Gate entries. `content/QUEUE.md` is
+unchanged: no row's status or score moved this run, and nothing here
+gives cause to touch it.
+
+**Verdict: nothing drafted. Neither commission in `content/COMMISSIONS.md`
+could clear the facts-needed stage; `content/drafts/`, the json sidecars,
+`research/facts/`, and `content/QUEUE.md` all stay unchanged.**
