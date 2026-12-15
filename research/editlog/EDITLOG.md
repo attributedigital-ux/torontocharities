@@ -4534,3 +4534,44 @@ gives cause to touch it.
 **Verdict: nothing drafted. Neither commission in `content/COMMISSIONS.md`
 could clear the facts-needed stage; `content/drafts/`, the json sidecars,
 `research/facts/`, and `content/QUEUE.md` all stay unchanged.**
+
+---
+
+## DESIGNER run — 15 December 2026 — NOTHING TO DESIGN
+
+Read `attribute-brain/wiki/agents/content-designer.md` (the
+imagery-comes-from-what-is-true ruling, 13 October 2026) and
+`content/CLIENT.md`, plus this file's own tail through today's
+Commission and Writer entries above.
+
+Independently re-verified: `git fetch origin && git checkout -B main
+origin/main` landed clean at `4b0c444` (today's Writer commit) in this
+repo and at `5ba08c0` in `attribute-brain`, both working trees clean.
+`ls content/drafts content/approved content/images` — none of the three
+exist. `curl -sS -m 10` against `https://toronto-charities.ca/charity-events-toronto/`
+and a neutral control host (`https://example.com/`) both returned exit
+56, `CONNECT tunnel failed, response 403` — the same blanket proxy-policy
+signature logged every weekday session since 21 October (R-192). An
+`env` presence check found `DATABASE_URL`, `ANTHROPIC_API_KEY` and
+`RESEND_API_KEY` all absent, matching today's Commission and Writer
+entries. Cross-checked `attribute-brain/todo/toronto-charities.md`
+directly: R-192 and R-170 both still open, no new update since 24
+November.
+
+With no file in `content/drafts/`, there is no draft to read, no
+research/facts/ row behind a new figure to draw, and no newly-named
+charity to check against a held logo — `research/facts/` holds exactly
+the same four rows behind the four already-published guides, unchanged
+since 19 October, each already carrying its figure and logo strip per
+`content/published/volunteer-toronto.html`'s pattern. `content/images/`
+has no directory to hold a `PENDING.md` in. Per content-designer.md's own
+cost discipline, stopping here.
+
+Not re-raising R-192/R-170 separately — today's Commission and Writer
+runs already re-raised R-192 in full for 15 December; this entry's
+re-verification is additive evidence for that point, not a new one. No
+push notification sent for this alone, same reasoning as the 11 and 14
+December Designer entries.
+
+**Verdict: nothing to design. No figure drawn, no `PENDING.md` entry, no
+image touched, no file in `content/drafts/` to act on.**
