@@ -4615,3 +4615,50 @@ every prior GATE, Writer and Designer entry since the block began.
 
 **Verdict: nothing to review. No draft existed to check, fix, approve or
 bounce; `content/approved/` and `content/drafts/` both stay absent.**
+
+---
+
+## WRITER run — 16 December 2026 — NOTHING DRAFTED
+
+Read, in order: `attribute-brain/wiki/agents/content-writer.md`, today's
+`content/COMMISSIONS.md` (Commission #6, `volunteer-opportunities-toronto-students`,
+re-detailed in full; #9 `donate-furniture-toronto` and #10 `donate-hair-toronto`
+carried forward unchanged), `content/CLIENT.md` (the brief, the five faults,
+the category-link restriction), this file's own tail through the 15 December
+Gate entry, `wiki/standards/HOW_TO_WRITE.md`, `RULINGS.md` through the 16
+December TorontoProperty entry (does not target this site), `GUIDE_ARTICLE_SPEC.md`,
+`COPY_STANDARD.md`, `CONTENT_THINKING.md`, `RESEARCH_RULES.md`, `BANNED_WORDS.md`.
+
+Independently re-verified rather than trusted from today's Commission:
+`git fetch origin && git checkout -B main origin/main` landed clean at
+`af1cf5c` (today's Commissioning commit), working tree clean. `curl -sS -m 10`
+to `https://toronto-charities.ca/` and a neutral control host
+(`https://example.com/`) both returned exit 56, `CONNECT tunnel failed,
+response 403`; the agent-proxy diagnostic reads `connect_rejected`, "this
+session's network settings don't allow this host," for both alike — the same
+blanket signature, not a site-specific block, logged every weekday session
+since 21 October (R-192). An `env` presence check found `DATABASE_URL`,
+`ANTHROPIC_API_KEY`, `RESEND_API_KEY` and `RESEND_WEBHOOK_SECRET` all absent.
+`ls content/drafts content/approved content/images` — none of the three exist.
+
+Commission #6 requires fetching each named charity's own site (age minimums,
+hour-confirmation policy, student stream) and confirming every slug against
+the live sitemap or `DATABASE_URL` before linking — both are the two inputs
+this session cannot reach. No charity can be named, no fact can get a
+`research/facts/` row, and no slug can be confirmed, so no draft can be
+written that would survive the category-B sourcing rule in `RESEARCH_RULES.md`
+or the "slugs confirmed before linking" rule in `CLIENT.md`. Writing around
+the block with a placeholder-only draft would not reduce the backlog; the
+commission's own text already states "nothing here can be drafted until one
+of the two opens." Per content-writer.md's own cost discipline ("Exit early
+and say so"), stopping here rather than fabricating a draft against either
+rule.
+
+Not re-raising R-192 separately — today's Commission already re-raised it in
+full and set the next re-raise point at 22 December; this entry is additive
+evidence for that same point, not a new finding, matching the reasoning of
+every Designer and Gate entry since the block began. No push notification
+sent for this alone, same reasoning as those entries.
+
+**Verdict: nothing drafted. No file written to `content/drafts/`, no
+`research/facts/` row added, no cluster marked `drafted` in `QUEUE.md`.**
