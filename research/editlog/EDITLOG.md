@@ -4858,3 +4858,57 @@ prior Gate entry since the block began.
 
 **Verdict: nothing to review. No draft read, no facts checked, no links
 fetched, no file moved to `content/approved/`.**
+
+---
+
+## WRITER run — 18 December 2026 — NOTHING DRAFTED
+
+Fresh session. Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+today's `content/COMMISSIONS.md` (Track 2 `toronto-charity-news-2026-12-18`,
+plus #6 `volunteer-opportunities-toronto-students`, #9
+`donate-furniture-toronto`, #10 `donate-hair-toronto` carried forward
+unchanged), `content/CLIENT.md` (the brief, the five faults, the
+category-link restriction, and its own "nothing has published since 13
+October" note), this file's tail through yesterday's (17 December)
+Commission/Writer/Designer/Gate entries, `wiki/standards/HOW_TO_WRITE.md`,
+`RULINGS.md` through its 17 December entries (the "actually/actual" heading
+finding; nothing else targets this site), `GUIDE_ARTICLE_SPEC.md`,
+`COPY_STANDARD.md`, `CONTENT_THINKING.md`, `RESEARCH_RULES.md`,
+`BANNED_WORDS.md`.
+
+Independently re-verified rather than trusted from today's Commission: `git
+fetch origin && git checkout -B main origin/main` landed clean at
+`3bd2e3b` (today's Commissioning commit), working tree clean. An `env`
+presence check found `DATABASE_URL`, `ANTHROPIC_API_KEY` and
+`RESEND_API_KEY` all absent. `curl -sS -m 10` to `https://toronto-charities.ca/`
+and a neutral control host (`https://example.com/`) both returned exit 56,
+`CONNECT tunnel failed, response 403` — the agent-proxy diagnostic reads
+`connect_rejected`, "this session's network settings don't allow this
+host," for both alike, the same blanket signature as every weekday session
+since 21 October (R-192). `ls content/drafts content/approved
+content/images` — none of the three exist. No `content/EXPERT-INPUT.md`.
+
+The Friday news track needs this week's items from Google News RSS and the
+nine named outlets' own feeds — nothing here is in CRA bulk-import data or
+the database, it is this week's news, full stop — plus a live slug/category
+check for every charity named. The three carried-forward evergreen rows
+need each named charity's own site for its load-bearing facts (student
+stream/age minimum/hour-confirmation; furniture condition/pickup; hair
+length/condition) and the same live slug check before linking. All four
+inputs are the two this session cannot reach. No item can get a
+`research/facts/` row, no charity's slug can be confirmed, so no draft can
+be written that would survive `RESEARCH_RULES.md`'s sourcing rule or
+`CLIENT.md`'s "slugs confirmed before linking" rule. The Commission's own
+text already states nothing here can be drafted until the block lifts. Per
+content-writer.md's cost discipline ("Exit early and say so"), stopping
+here rather than fabricating a draft or a news item against either rule.
+
+Not re-raising R-192 separately — the 16 December commission already
+re-raised it in full and set the next re-raise point at 22 December; this
+entry is additive evidence for that same point, matching the reasoning of
+every Commission/Writer/Designer/Gate entry since the block began. No push
+notification sent for this alone, same reasoning as those entries.
+
+**Verdict: nothing drafted. No file written to `content/drafts/`, no
+`research/facts/` row added, no cluster marked `drafted` in `QUEUE.md`, no
+Track 2 news issue written.**
