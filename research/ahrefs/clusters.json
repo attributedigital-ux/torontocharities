@@ -1,5 +1,5 @@
 {
-  "pulled": "2026-12-14",
+  "pulled": "2026-12-21",
   "pull_params": {
     "tool": "keywords-explorer-matching-terms",
     "country": "ca",
@@ -8,22 +8,23 @@
     "units_spent": 990
   },
   "serp_checks": [],
-  "note": "Tenth pull for these seeds (13 Oct all-terms, 19 Oct, 26 Oct, 2 Nov, 9 Nov, 16 Nov, 23 Nov, 30 Nov, 7 Dec, this one, all terms=questions). terms=questions only, per researcher brief. Head seed terms themselves (e.g. 'volunteer toronto' 2,800/mo) are not question-phrased so do not appear here; their volumes/KD stay as recorded in the 13 Oct all-terms pull already in QUEUE.md, unchanged — this weekly pull tracks the question-phrased variants only and does not feed QUEUE.md's Vol/KD/Score columns, which stay anchored to the 13 Oct all-terms pull. No SERP re-check spent this run: nothing moved far enough to earn one under the brief's one-pull-a-week cap.",
-  "delta_vs_7_dec_pull": [
-    "where to donate clothes toronto: difficulty 4 -> 3, volume unchanged at 90. Breaks the five-pull hold at KD4 (9 Nov through 7 Dec) for the first time since that drift settled — the row the 7 Dec pack called 'the most settled reading in this cache' no longer is. Movement is toward easier, not harder; no status/score change (KD anchored to the 13 Oct all-terms pull regardless).",
+  "note": "Eleventh pull for these seeds (13 Oct all-terms, 19 Oct, 26 Oct, 2 Nov, 9 Nov, 16 Nov, 23 Nov, 30 Nov, 7 Dec, 14 Dec, this one, all terms=questions since the first). terms=questions only, per researcher brief. Head seed terms themselves (e.g. 'volunteer toronto' 2,800/mo) are not question-phrased so do not appear here; their volumes/KD stay as recorded in the 13 Oct all-terms pull already in QUEUE.md, unchanged — this weekly pull tracks the question-phrased variants only and does not feed QUEUE.md's Vol/KD/Score columns, which stay anchored to the 13 Oct all-terms pull. No SERP re-check spent this run: nothing moved far enough to earn one under the brief's one-pull-a-week cap.",
+  "delta_vs_14_dec_pull": [
+    "where to donate clothes toronto: unchanged at volume 90 / difficulty 3 — second consecutive read at 3 after last week's break from the five-pull KD4 hold. One more matching read clears this cache's own three-pull settle bar.",
     "where to donate clothes in toronto: unchanged at volume 10 / difficulty 1.",
-    "where to donate books toronto: difficulty held at 7 for a second consecutive pull (7 Dec, 14 Dec), volume unchanged at 100 — one more matching read from this cache's own three-pull settle bar.",
+    "where to donate books toronto: unchanged at volume 100 / difficulty 7 — THIRD consecutive read at 7 (7 Dec, 14 Dec, 21 Dec), clearing this cache's three-pull settle bar for the first time on this keyword. The resting value is no longer in question; no status/score change (KD anchored to the 13 Oct all-terms pull regardless).",
     "where to donate books in toronto: unchanged at volume 10 / difficulty 7, still converged with the primary term.",
     "where to donate used books toronto: unchanged at volume 0 / difficulty 32 — still unscored, zero-volume noise.",
-    "where to donate furniture toronto: difficulty held at 10 for a second consecutive pull (7 Dec, 14 Dec), confirming last week's break from the five-pull KD0 hold was not a blip. Volume ticked 80 -> 90. One more matching read from the three-pull settle bar; still far below the 2 Nov SERP check's organic incumbents (lowest DR35), WINNABLE NOW carried forward.",
+    "where to donate furniture toronto: unchanged at volume 90 / difficulty 10 — THIRD consecutive read at KD10 (7 Dec, 14 Dec, 21 Dec), clearing the three-pull settle bar. Parent_topic label changed this pull from 'donate furniture with free pick up toronto' to 'furniture bank' — Ahrefs's own re-labelling of the same cluster, not a new term or a volume/difficulty change; still far below the 2 Nov SERP check's organic incumbents (lowest DR35), WINNABLE NOW carried forward.",
     "where to donate furniture in toronto: unchanged at volume 10 / difficulty 10.",
     "where to donate used furniture in toronto: unchanged, volume 0, difficulty null.",
-    "how to volunteer in toronto: difficulty held at 24 for a FOURTH consecutive pull (23 Nov, 30 Nov, 7 Dec, 14 Dec), volume unchanged at 20 — well past the three-pull settle bar now, the resting value is not in question. Inside row #1/#3's fold, covered by the published volunteer-toronto guide, no row/status/score change.",
-    "where can i volunteer in toronto: difficulty held at 22 for a THIRD consecutive pull (30 Nov, 7 Dec, 14 Dec) — clears this cache's own three-pull settle bar for the first time on this keyword. Volume unchanged at 10. Same fold, no consequence.",
-    "where to volunteer in toronto: difficulty held at 15 for a second consecutive pull (7 Dec, 14 Dec), after the 7 Dec move off a five-pull hold at 16. Volume unchanged at 20.",
+    "how to volunteer in toronto: difficulty held at 24 for a FIFTH consecutive pull (23 Nov, 30 Nov, 7 Dec, 14 Dec, 21 Dec), volume unchanged at 20. Inside row #1/#3's fold, covered by the published volunteer-toronto guide, no row/status/score change.",
+    "where can i volunteer in toronto: difficulty held at 22 for a FOURTH consecutive pull (30 Nov, 7 Dec, 14 Dec, 21 Dec) — already past the settle bar, holding further. Volume unchanged at 10.",
+    "where to volunteer in toronto: difficulty held at 15 for a THIRD consecutive pull (7 Dec, 14 Dec, 21 Dec), clearing this cache's three-pull settle bar. Volume unchanged at 20.",
     "where to volunteer toronto (no 'in'): unchanged, volume 20, difficulty null, still unscored.",
-    "charity events toronto / charities in toronto / food bank toronto: no question-phrased volume again, tenth pull running. Covered rows #11, #12 unaffected.",
-    "No new non-zero parent_topic surfaced outside the clusters already on QUEUE.md — tenth pull in a row with this result. Rows #6 (volunteer-opportunities-toronto-students) and #10 (donate-hair-toronto) are outside these eight seed keywords and are not re-verified by this pull (writer/gate territory, not a keyword question, per standing note)."
+    "charity events toronto / charities in toronto / food bank toronto: no question-phrased volume again, eleventh pull running. Covered rows #11, #12 unaffected.",
+    "One new zero-volume row surfaced this pull not seen in the 14 Dec cache: 'where to volunteer this christmas in toronto' (volume 0, difficulty null) — seasonal noise, not actionable.",
+    "No new non-zero parent_topic surfaced outside the clusters already on QUEUE.md — eleventh pull in a row with this result. Rows #6 (volunteer-opportunities-toronto-students) and #10 (donate-hair-toronto) are outside these eight seed keywords and are not re-verified by this pull (writer/gate territory, not a keyword question, per standing note)."
   ],
   "clusters": [
     {
@@ -35,7 +36,7 @@
           "keyword": "where to donate clothes toronto",
           "volume": 90,
           "difficulty": 3,
-          "note": "difficulty moved 4 -> 3 this pull, breaking a five-pull hold at 4 (9 Nov through 7 Dec) — first move since that drift began. Easier, not harder; watch next pull before calling it a new resting value."
+          "note": "unchanged, second consecutive read at 3 (14 Dec, 21 Dec) after the 14 Dec break from a five-pull hold at 4. One more matching read clears the three-pull settle bar."
         },
         {
           "keyword": "where to donate clothes in toronto",
@@ -54,7 +55,7 @@
           "keyword": "where to donate books toronto",
           "volume": 100,
           "difficulty": 7,
-          "note": "difficulty held at 7 for a second consecutive pull (7 Dec, 14 Dec) after the 7 Dec move off a three-pull hold at 6"
+          "note": "difficulty held at 7 for a THIRD consecutive pull (7 Dec, 14 Dec, 21 Dec) — clears this cache's own three-pull settle bar. Resting value no longer in question."
         },
         {
           "keyword": "where to donate books in toronto",
@@ -71,15 +72,15 @@
       ]
     },
     {
-      "parent_topic": "donate furniture with free pick up toronto",
+      "parent_topic": "furniture bank (was: donate furniture with free pick up toronto)",
       "score": 9,
-      "status": "ready — WINNABLE NOW, carried forward; KD10 now held for a second consecutive pull",
+      "status": "ready — WINNABLE NOW, carried forward; KD10 now held for a third consecutive pull",
       "questions": [
         {
           "keyword": "where to donate furniture toronto",
           "volume": 90,
           "difficulty": 10,
-          "note": "difficulty held at 10 for a second consecutive pull (7 Dec, 14 Dec), confirming last week's break from the five-pull KD0 hold was not a blip. Volume 80->90. Still far below the 2 Nov SERP check's organic incumbents (lowest DR35); WINNABLE NOW carried forward, caveat stands: AI Overview/local pack/PAA outrank the first organic result."
+          "note": "difficulty held at 10 for a THIRD consecutive pull (7 Dec, 14 Dec, 21 Dec), clearing the three-pull settle bar. Volume unchanged at 90. Ahrefs relabelled this cluster's parent_topic from 'donate furniture with free pick up toronto' to 'furniture bank' this pull — a tool-side label change, not a new term. Still far below the 2 Nov SERP check's organic incumbents (lowest DR35); WINNABLE NOW carried forward, caveat stands: AI Overview/local pack/PAA outrank the first organic result."
         },
         {
           "keyword": "where to donate furniture in toronto",
@@ -104,13 +105,13 @@
           "keyword": "how to volunteer in toronto",
           "volume": 20,
           "difficulty": 24,
-          "note": "difficulty held at 24 for a FOURTH consecutive pull (23 Nov, 30 Nov, 7 Dec, 14 Dec) — well past this cache's three-pull settle bar now. Volume unchanged at 20. No row/status/score change (already folded, covered by the published guide)."
+          "note": "difficulty held at 24 for a FIFTH consecutive pull (23 Nov, 30 Nov, 7 Dec, 14 Dec, 21 Dec) — well past this cache's three-pull settle bar. Volume unchanged at 20. No row/status/score change (already folded, covered by the published guide)."
         },
         {
           "keyword": "where can i volunteer in toronto",
           "volume": 10,
           "difficulty": 22,
-          "note": "difficulty held at 22 for a THIRD consecutive pull (30 Nov, 7 Dec, 14 Dec) — clears this cache's three-pull settle bar for the first time on this keyword. Volume unchanged at 10."
+          "note": "difficulty held at 22 for a FOURTH consecutive pull (30 Nov, 7 Dec, 14 Dec, 21 Dec) — already cleared the settle bar last week, holding further. Volume unchanged at 10."
         }
       ]
     },
@@ -123,7 +124,7 @@
           "keyword": "where to volunteer in toronto",
           "volume": 20,
           "difficulty": 15,
-          "note": "difficulty held at 15 for a second consecutive pull (7 Dec, 14 Dec) after the 7 Dec move off a five-pull hold at 16"
+          "note": "difficulty held at 15 for a THIRD consecutive pull (7 Dec, 14 Dec, 21 Dec), clearing the three-pull settle bar after the 7 Dec move off a five-pull hold at 16."
         },
         {
           "keyword": "where to volunteer toronto",

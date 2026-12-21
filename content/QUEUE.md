@@ -3,32 +3,35 @@
 Weekly tracks run on a schedule, not from this queue. The queue holds
 evergreen clusters only, `ready` since Richard said go on 13 Oct 2026.
 Head-term data: Ahrefs matching-terms, country CA, 13 Oct 2026 (terms=all).
-Score = volume ÷ (KD+1). Re-ranked 14 Dec 2026 against
+Score = volume ÷ (KD+1). Re-ranked 21 Dec 2026 against
 `research/ahrefs/clusters.json` (terms=questions pull, same eight seed
-keywords, tenth pull on this cache — 13 Oct all-terms, 19 Oct questions,
+keywords, eleventh pull on this cache — 13 Oct all-terms, 19 Oct questions,
 26 Oct questions, 2 Nov questions, 9 Nov questions, 16 Nov questions, 23
-Nov questions, 30 Nov questions, 7 Dec questions, this one; see
-research/EVIDENCE.md) and against `content/published/` (live-guides check:
-WebFetch to `https://toronto-charities.ca/guides/` was attempted this run
-and failed with `getaddrinfo ENOTFOUND` — the same egress fault as every
-prior attempt, R-192, still open per
+Nov questions, 30 Nov questions, 7 Dec questions, 14 Dec questions, this
+one; see research/EVIDENCE.md) and against `content/published/`
+(live-guides check: WebFetch to `https://toronto-charities.ca/guides/` was
+attempted this run and failed with `getaddrinfo ENOTFOUND` — the same
+egress fault as every prior attempt, R-192, still open per
 `attribute-brain/todo/toronto-charities.md`; no `research/gsc/` snapshot
 exists either. "Published" below is read from the repo's own
 `content/published/*.json`, unchanged since 19 Oct, nothing has published
 since 13 Oct).
 
-No row's Status or Score changes this pull. Row #4's difficulty-4 hold
-(settled through five consecutive pulls, 9 Nov–7 Dec) broke this run for
-the first time: 4 → 3, easier rather than harder. Row #9's KD10 reading
-(first seen 7 Dec, breaking a five-pull hold at KD0) held for a second
-consecutive pull, confirming last week's move was not a blip; volume
-ticked 80 → 90. "How to volunteer in toronto" (inside row #1/#3's fold)
-held at difficulty 24 for a fourth consecutive pull, well past this
-cache's three-pull settle bar. "Where can i volunteer in toronto" (same
-fold) held at difficulty 22 for a third consecutive pull, clearing the
-settle bar for the first time on this keyword. Row #7's own head term
-("where to donate books toronto") held at difficulty 7 for a second
-consecutive pull after last week's 6 → 7 move. See research/EVIDENCE.md.
+No row's Status or Score changes this pull. Three readings cleared this
+cache's own three-consecutive-pull settle bar for the first time this run:
+row #7's own head term ("where to donate books toronto") held difficulty 7
+for a third consecutive pull (7 Dec, 14 Dec, 21 Dec); row #9's KD10
+reading (first seen 7 Dec, breaking a five-pull hold at KD0) held for a
+third consecutive pull, volume steady at 90; and "where to volunteer in
+toronto" (inside row #1/#3's fold) held difficulty 15 for a third
+consecutive pull. Row #4's own head term ("where to donate clothes
+toronto") held its difficulty-3 reading for a second consecutive pull, one
+more needed to settle. "How to volunteer in toronto" and "where can i
+volunteer in toronto" (same fold) held their prior readings for a fifth
+and fourth consecutive pull respectively — already settled, holding
+further. Ahrefs relabelled row #9's parent_topic from "donate furniture
+with free pick up toronto" to "furniture bank" this pull: a tool-side
+label change, not a new term or a score change. See research/EVIDENCE.md.
 Rows #1, #5, #6, #8, #10 were not in today's seed keywords and stay as
 last ranked.
 
@@ -49,13 +52,13 @@ last ranked.
 
 No new cluster surfaced this pull: every question-phrased term under the
 eight seed keywords maps to a parent_topic already on this table (see
-clusters.json), the tenth pull running with this result. No row's status
-changed. Row #4's five-pull KD4 hold (9 Nov–7 Dec) broke for the first time
-this run, moving to KD3 — easier, not harder. Row #9's KD10 reading, first
-seen 7 Dec, held for a second consecutive pull (vol 80 → 90); "how to
-volunteer in toronto" held difficulty 24 for a fourth consecutive pull
-(inside row #1/#3's fold); "where can i volunteer in toronto" (same fold)
-cleared the three-pull settle bar at difficulty 22 for the first time; row
-#7's own head term held difficulty 7 for a second consecutive pull after
-last week's 6 → 7 move. None of this changes a score or status (see
-research/EVIDENCE.md).
+clusters.json), the eleventh pull running with this result. No row's
+status changed. Row #7's own head term cleared this cache's three-pull
+settle bar (difficulty 7 held 7 Dec, 14 Dec, 21 Dec); row #9's KD10
+reading cleared it too (held 7 Dec, 14 Dec, 21 Dec, volume steady at 90);
+"where to volunteer in toronto" (inside row #1/#3's fold) also cleared it
+(difficulty 15 held three pulls running). Row #4's own head term held its
+difficulty-3 reading a second time (90), one more pull from settled.
+"How to volunteer in toronto" and "where can i volunteer in toronto"
+(same fold) held their already-settled readings further. None of this
+changes a score or status (see research/EVIDENCE.md).
