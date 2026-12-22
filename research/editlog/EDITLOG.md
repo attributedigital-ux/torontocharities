@@ -5121,3 +5121,62 @@ this alone, same reasoning as every Commission/Writer/Designer/Gate entry
 since the block began.
 
 **Verdict: no drafts submitted this cycle — nothing to review.**
+
+## WRITER run — 22 December 2026 — NOTHING DRAFTED
+
+Fresh session. Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+today's `content/COMMISSIONS.md` (#6 `volunteer-opportunities-toronto-students`,
+#9 `donate-furniture-toronto`, #10 `donate-hair-toronto`, all three carried
+forward unchanged and all three marked "Confirmed blocked this session" in
+the commission's own text), `content/CLIENT.md` (the brief, the five faults,
+the category-link restriction, the "nothing has published since 13 October"
+note), `content/QUEUE.md` (no row's status or score moved on the 21 December
+pull), this file's tail through 21 December's Commission/Writer/Designer/
+Gate entries, `wiki/standards/HOW_TO_WRITE.md`, `RULINGS.md` through its
+latest (20 December, Toronto-Property's listing-overview finding; nothing
+targets this site), `GUIDE_ARTICLE_SPEC.md`, `COPY_STANDARD.md`,
+`CONTENT_THINKING.md`, `RESEARCH_RULES.md`, `BANNED_WORDS.md`. Checked each
+of the six standards files' and `RULINGS.md`'s own last-commit date: all six
+last touched 16 December, `RULINGS.md` last touched 20 December — both
+already covered by 21 December's writer entry, nothing new since.
+
+Independently re-verified rather than trusted from today's Commission: `git
+fetch origin && git checkout -B main origin/main` landed clean at `a4b1f9a`
+(today's Commissioning commit), working tree clean. An `env` presence check
+(`env | grep -E '^(DATABASE_URL|ANTHROPIC_API_KEY|RESEND_API_KEY)='`) found
+all three absent (no match, grep exit 1). `curl -sS -m 10` to
+`https://toronto-charities.ca/` and a neutral control host
+(`https://example.com/`) both returned exit 56, `CONNECT tunnel failed,
+response 403` (HTTP 000); the agent-proxy diagnostic reads
+`connect_rejected`, "this session's network settings don't allow this
+host," for both alike — the same blanket signature as every weekday session
+since 21 October (R-192). `ls content/drafts content/approved content/images`
+— none of the three exist. No `content/EXPERT-INPUT.md`. Checked
+`attribute-brain/todo/toronto-charities.md` and `RULINGS.md` directly rather
+than only through the commission: R-192 and R-170 both still open, nothing
+added for this client since the dates already named above, no new `raw/`
+entry naming toronto-charities since 20 October.
+
+All three carried-forward rows need a live fetch of the named charity's own
+site for their load-bearing facts (student stream/age minimum/
+hour-confirmation; furniture condition/pickup; hair length/condition/
+preparation) and a live slug check against the sitemap or `DATABASE_URL`
+before any profile link — `CLIENT.md`'s "no charity profile link that was
+guessed" rule and `RESEARCH_RULES.md`'s sourcing rule both require this, and
+this session's own task brief states the same fetch-before-link rule
+directly. Both routes are the two this session cannot reach. No item can
+get a `research/facts/` row, no slug can be confirmed, so no draft can be
+written that would survive either rule. The Commission's own text already
+states nothing here can be drafted until the block lifts. Per
+content-writer.md's cost discipline ("Exit early and say so"), stopping
+here rather than fabricating a draft against either rule.
+
+Not re-raising R-192 separately — today's Commission already re-raised it in
+full at the named re-raise point (set 16 December, reconfirmed 17 and 21
+December); this entry is additive evidence for that same point, matching
+the reasoning of every Commission/Writer/Designer/Gate entry since the
+block began.
+
+**Verdict: nothing drafted. No file written to `content/drafts/`, no
+`research/facts/` row added, no cluster marked `drafted` in `QUEUE.md`,
+no Track 2/Track 3 item written.**
