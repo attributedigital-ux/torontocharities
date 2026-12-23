@@ -1,28 +1,26 @@
-# Commissions — 22 December 2026 (Tuesday)
+# Commissions — 23 December 2026 (Wednesday)
 
-Written by the editor, commissioning run. Tuesday is not a fixed-track day —
-Monday (events) and Friday (news) are the only fixed days per `CLIENT.md`,
-so today's job is `CLIENT.md`'s "on other days, commission one or two guides
-from the queue." All three `ready`/`commissioned` rows on `content/QUEUE.md`
-(#6, #9, #10) were re-detailed in full within the last week and nothing in
-`research/EVIDENCE.md` or `content/QUEUE.md` has moved since 21 December —
-re-deriving any one of them today, with zero evidence change, is exactly the
-ceremony `content-engine.md`'s "when the three stages are the answer" ruling
-warns against. Carried forward in full below, same convention as every prior
-day since 16 December, so a writer session that finally gets a working
+Written by the editor, commissioning run. Wednesday is not a fixed-track
+day — Monday (events) and Friday (news) are the only fixed days per
+`CLIENT.md`, so today's job is `CLIENT.md`'s "on other days, commission one
+or two guides from the queue." The researcher's last pull was 21 December
+(the eleventh on this cache, weekly cadence) and nothing in
+`research/EVIDENCE.md` or `content/QUEUE.md` has moved since: no new
+cluster, no cannibalisation risk, no status change on the three
+`ready`/`commissioned` rows (#6, #9, #10). Re-deriving any one of them today
+against zero evidence change is exactly the ceremony `content-engine.md`'s
+"when the three stages are the answer" ruling warns against, so all three
+are carried forward in full below, unchanged, same convention as every
+prior day since 16 December — a writer session that finally gets a working
 `DATABASE_URL` or open egress has a complete, actionable brief the moment it
-opens. Replaces 21 December's file in full.
-
-**Today is also the named re-raise point for R-192 (egress/`DATABASE_URL`),
-set 16 December and reconfirmed 17 December and 21 December.** Raised in
-full below, under "For Richard."
+opens. Replaces 22 December's file in full.
 
 ## Connectivity, checked this session
 
-Independently re-verified rather than trusted from the 21 December entry:
-`git fetch origin` landed clean, `main` up to date with `origin/main` at
-`bab47b9` (21 December's Editor Gate commit), working tree clean, nothing to
-commit before this run. An `env | grep -E
+Independently re-verified rather than trusted from the 22 December entry:
+`git fetch origin && git checkout -B main origin/main` landed clean at
+`023b4b7` (22 December's Editor Gate commit), working tree clean, nothing
+to commit before this run. An `env | grep -E
 '^(DATABASE_URL|ANTHROPIC_API_KEY|RESEND_API_KEY)='` check found all three
 absent from this session's environment (no match, grep exit 1). `curl -sS
 -m 10 -o /dev/null -w "HTTP:%{http_code} exit:%{exitcode}"` to
@@ -35,48 +33,74 @@ session since 21 October (R-192). `ls content/drafts content/approved
 content/images` — none of the three exist. No `content/EXPERT-INPUT.md`
 exists either.
 
-Read `research/EVIDENCE.md` and `content/QUEUE.md` (both the 21 December
-researcher pull, the eleventh on this cache): no new cluster, no
-cannibalisation risk, no status change on #6/#9/#10 since the 21 December
-commission. Checked `attribute-brain/todo/toronto-charities.md` directly:
-R-192 (egress/`DATABASE_URL`) and R-170 (category mapping) both still open.
-R-192's own ledger entry (line 28, plus its two UPDATE lines) still carries
-no text dated past 20 October, even though `EDITLOG.md` has reconfirmed the
-identical block on every weekday run since — the bookkeeping gap flagged on
-14/21 December is unchanged; raised again below. Checked
-`attribute-brain/RULINGS.md` through its latest entry (20 December, the
-listing-overviews mid-sentence shingle-reuse finding): nothing added since,
-nothing targets this site, its researcher brief, its scoring method or its
-cannibalisation map. Checked `attribute-brain/raw/` for anything dated after
-16 December naming toronto-charities: nothing found.
-
-This is the seventieth calendar day with no draft produced since 13 October
-(`date` diff, 13 Oct → 22 Dec), per `research/editlog/EDITLOG.md`'s unbroken
-run of "NOTHING DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW" entries
-through 21 December's gate run. A commission is a brief, not a draft, and
-does not itself need live egress, so today's queue commissions are carried
-forward in full below regardless; none can clear its facts-needed section
-until the block lifts.
+This is **day 71 since 13 October with no draft produced** (`date` diff, 13
+Oct → 23 Dec), per `research/editlog/EDITLOG.md`'s unbroken run of "NOTHING
+DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW" entries through 22
+December's gate run. A commission is a brief, not a draft, and does not
+itself need live egress, so today's queue commissions are carried forward
+in full below regardless; none can clear its facts-needed section until the
+block lifts.
 
 ## What the last ten EDITLOG entries say the writer keeps getting wrong
 
-Checked `research/editlog/EDITLOG.md`'s tail through 21 December (the
-latest entries on file): the last ten entries (Writer/Designer/Gate, 16
-through 21 December) are every one "NOTHING DRAFTED"/"NOTHING TO DESIGN"/
-"NOTHING TO REVIEW," because nothing has drafted since 13 October. There is
-no new prose fault specific to this writer's own output this run — the
-writer has produced no output to fault since the block began. The standing
-lessons already folded into every "do not claim" list below are: the
-bare-intensifier family ("real"/"genuine(ly)"/"actually"/"actual") reaching
-headings as well as body text (`RULINGS` 2026-12-17), the five faults named
-directly in `CLIENT.md` (unsourced superlatives, invented beliefs about the
-reader, invented numbers/comparisons, unchecked claims about our own site,
-FAQ-restating H2s), the category-link restriction (R-170), the verb-on-object
-ban, the no-metaphor ruling (2026-12-06), and the failed-probe phrasing rule
-(2026-11-16). Nothing new from `RULINGS.md` since 20 December applies to this
-site.
+Checked `research/editlog/EDITLOG.md`'s tail through 22 December (the
+latest entries on file): the last ten entries (Commission/Writer/Designer/
+Gate, 21 and 22 December) are every one "NOTHING DRAFTED"/"NOTHING TO
+DESIGN"/"NOTHING TO REVIEW," because nothing has drafted since 13 October.
+There is no new prose fault specific to this writer's own output this run —
+the writer has produced no output to fault since the block began. The
+standing lessons already folded into every "do not claim" list below are
+unchanged: the bare-intensifier family ("real"/"genuine(ly)"/"actually"/
+"actual") reaching headings as well as body text (`RULINGS` 2026-12-17), the
+five faults named directly in `CLIENT.md` (unsourced superlatives, invented
+beliefs about the reader, invented numbers/comparisons, unchecked claims
+about our own site, FAQ-restating H2s), the category-link restriction
+(R-170), the verb-on-object ban, the no-metaphor ruling (2026-12-06), and
+the failed-probe phrasing rule (2026-11-16). Checked `RULINGS.md` through
+its latest entry (20 December, the listing-overviews mid-sentence
+shingle-reuse finding on TorontoProperty): nothing added since, nothing
+targets this site.
 
-## Evergreen Track 3 — carried forward unchanged from 21 December
+## A correction to the running ledger note (not a new finding, a fix to a repeated one)
+
+Every commission since at least 16 December has stated that `todo/
+toronto-charities.md`'s R-192 entry "carries no text dated past 20
+October." Read directly this session rather than trusted again: that is
+not accurate. The bullet opened 16 October does stop dated text at its own
+original line, but the UPDATE lines filed under it run to **7 December**
+(11-16, 11-17, 11-24, 11-30, 12-01, 12-07 — six update lines, not the "two"
+this file has been describing), each one an independent re-confirmation of
+the same block from a writer, designer or commissioning session. The
+substance every prior entry drew from this — the block is real, unresolved,
+and re-confirmed on essentially every weekday session — stands and is
+independently re-confirmed again above. Only the specific claim about how
+sparse that file's own bookkeeping is was wrong, repeated six times running
+without anyone re-reading the source. Not escalating as [NEEDS RICHARD]:
+this is an editorial correction to a date claim, not a new fact needing his
+decision.
+
+## A new item surfaced this session: Neon billing (R-485), not previously in this file's chain
+
+Reading `todo/toronto-charities.md` directly (rather than only `EVIDENCE.md`
+and `QUEUE.md`, which don't carry it) surfaced `R-485` (added 18 December,
+due 21 December, now two days overdue, unresolved): Neon's compute
+allowance for this project (`fragrant-paper-82309673`) was reported
+exhausted again on 17 December, the same recurring month-end pattern as
+R-026/R-193/R-213/R-335 before it, each previously closed on the same
+reasoning ("will recur, reopen with a fresh id if it does"). The static
+rebuild means the four published guides don't touch Neon per view, but
+every commission in this file links charity profile pages, which are
+rendered on demand and do touch it — a reader following a profile link
+during an exhaustion window could hit a page that fails to render. This is
+a live-site reliability risk for links this file's own commissions require,
+not a content fault, and it is Richard's billing decision (`R-485`, Neon
+Launch Plan upgrade vs. continuing to accept the monthly recurrence), not
+something commissioning, writing or editing can fix. Flagging it here
+because it bears directly on whether this file's own required links will
+resolve for a reader, not duplicating it as a second item — it already has
+its own ledger entry and its own `due:` date.
+
+## Evergreen Track 3 — carried forward unchanged from 22 December
 
 ### Commission: Volunteer opportunities in Toronto for students
 
@@ -153,12 +177,12 @@ drafted until one of the two opens.
 
 **Slug:** `donate-furniture-toronto`
 **Cluster / intent tier:** Evergreen Track 3, queue row #9. Carried forward
-unchanged: "where to donate furniture toronto" holds KD10/vol90 for a fourth
-consecutive pull (7 Dec → 14 Dec → 21 Dec, having cleared the researcher
-cache's own settle bar on 21 December); WINNABLE NOW carried forward on the
-2 November SERP-weakness evidence (lowest incumbent DR35, the real
-constraint being an AI Overview, a local pack and a PAA box outranking the
-first organic result, not a strong competitor).
+unchanged: "where to donate furniture toronto" now holds KD10/vol90 for a
+fourth consecutive pull (7 Dec → 14 Dec → 21 Dec, having cleared the
+researcher cache's own three-pull settle bar on 21 December); WINNABLE NOW
+carried forward on the 2 November SERP-weakness evidence (lowest incumbent
+DR35, the real constraint being an AI Overview, a local pack and a PAA box
+outranking the first organic result, not a strong competitor).
 
 **The angle, in one sentence:** a dated list of which Toronto charities
 currently accept furniture donations, what condition they require it in,
@@ -311,32 +335,21 @@ Unchanged since 4 November, including rulings through 20 December:
 
 ## For Richard
 
-**R-192 (egress/`DATABASE_URL`) — raised in full today, per the named point
-set 16 December and reconfirmed 17 and 21 December. Nothing has moved.**
-Independently re-confirmed this session (see Connectivity above): the
-identical blanket `connect_rejected`/HTTP 403 on both the live site and a
-neutral control host, all three named credentials still absent,
-`content/drafts/` still absent. This is **the seventieth calendar day since
-13 October with zero drafts, zero designs and zero gate reviews** — every
-Commission/Writer/Designer/Gate entry in `research/editlog/EDITLOG.md` since
-the block began reads "NOTHING DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO
-REVIEW." Three fully-specified, ready commissions (#6, #9, #10 above) and an
-unknown number of unpublished Monday/Friday issues sit waiting on exactly
-one of two things: a working `DATABASE_URL` for this session type, or
-general web egress to `toronto-charities.ca` and the outlets Track 2 needs.
-Asking directly: which of the two should be provisioned, or both, and is
-there a reason neither has been in over two months? Re-raising this as a
-decision request rather than another log entry, since a seventy-first
-identical entry would not add information the ledger does not already hold.
+**R-192 (egress/`DATABASE_URL`) — not re-raised in full today.** 22 December
+was the named re-raise point (set 16 December, reconfirmed 17 and 21
+December) and raised it in full as a direct decision request. One day on,
+nothing has moved and a second full write-up would be the "seventy-first
+identical entry" that same write-up said would add no information. Next
+named re-raise point: **29 December** (one week out, matching this item's
+recent weekly cadence). Today's own independent check (see Connectivity
+above) stands as this cycle's re-confirmation.
 
-**Carried, still unresolved [NEEDS RICHARD]:**
-`attribute-brain/todo/toronto-charities.md`'s R-192 ledger entry itself has
-had no text added since 20 October, even though `EDITLOG.md` records a
-re-confirmation on every weekday session since. Confirm whether these
-commissioning-side dates should also land on R-192's own ledger entry, or
-whether a single standing note there ("re-confirmed daily via EDITLOG, see
-that file for the running count") is enough and the dated re-raises here
-can stop repeating the same fact.
+**New this session, Richard's billing decision, separate from R-192:**
+`R-485` (Neon compute allowance exhausted, added 18 December, due 21
+December, now overdue) — see "A new item surfaced this session" above. This
+is the same recurring Neon month-end pattern closed and reopened five times
+before; the decision named each time (Neon Launch Plan upgrade, ~$19/mo, vs.
+continuing to accept the monthly recurrence) is still unmade.
 
 **Carried, unresolved [NEEDS RICHARD]:** `origin/static-rebuild` (still
 unmerged, last dated 13 October) sits in the repo and appears to be the
