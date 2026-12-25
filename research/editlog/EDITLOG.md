@@ -5643,3 +5643,53 @@ every prior entry in this run.
 **Verdict: nothing to design. No figure drawn, no `.svg` written, no row
 added to `content/images/PENDING.md` (the file does not exist, and no
 draft names a charity to list in it).**
+
+## GATE run — 25 December 2026 — NOTHING TO REVIEW
+
+Fresh session, no memory of writing any draft, per this role's own "always a
+different session than the writer" rule. Read, in order:
+`attribute-brain/wiki/agents/content-editor.md` (including the EDITLOG
+write-back instruction), `wiki/standards/HOW_TO_WRITE.md`,
+`EDITORIAL_PASS.md`, `RULINGS.md` (no entry touching this client or site
+since the 12/13 October link-plan and imagery/sponsorship rulings),
+`content/CLIENT.md` (the brief, the five faults, the category-link
+restriction), this file's tail through today's Commissioning, Writer and
+Designer entries (all three "NOTHING DRAFTED"/"NOTHING TO DESIGN", all
+citing R-192).
+
+Independently re-verified rather than trusted from today's prior entries:
+`ls content/drafts content/approved content/images` — none of the three
+exist. An `env` presence check for `DATABASE_URL`, `ANTHROPIC_API_KEY` and
+`RESEND_API_KEY` found all three absent (grep exit 1). `curl -sS -m 10` to
+`https://toronto-charities.ca/` and to a second, unrelated control host
+(`news.google.com`) both returned exit 56, `CONNECT tunnel failed, response
+403`; the agent-proxy's own diagnostic names both `connect_rejected`, "this
+session's network settings don't allow this host" — a destination refusal
+on two unrelated hosts, not a timeout and not site-specific, the same
+signature as every confirmation since 16 October (R-192). `git log -1`
+landed on `de53a02` (today's Designer commit); working tree clean before
+this edit.
+
+With no file in `content/drafts/`, the pass this role runs (facts audit
+against `research/facts/`, mechanical scans, heading/read-aloud pass,
+format and link curls, `prose_gate.py`) has nothing to run against: no
+claim to check, no internal or outbound link to fetch, no heading list to
+read, no draft to pass through the gate script. Per this role's own
+cost-discipline rule ("Nothing in `content/drafts/`? Stop in one line."),
+stopping here rather than fabricating a review of work that does not
+exist.
+
+Today is the seventy-fifth calendar day since 13 October with zero drafts,
+zero designs and zero gate reviews. Not re-raising R-192 separately — the
+next named re-raise point stays 29 December (set 16 December, reconfirmed
+every session since); R-485 (Neon billing, overdue since 21 December)
+stays Richard's open billing decision, already flagged in today's
+Commissioning entry, not re-derived here. This entry is additive evidence
+for the same two open points, matching the reasoning of every
+Commissioning/Writer/Designer/Gate entry since the block began. No push
+notification sent for this alone — nothing changed from yesterday's
+identical gate finding.
+
+**Verdict: nothing to review. No draft read, no file moved to
+`content/approved/`, no link checked, no fact checked, `prose_gate.py` not
+run (nothing to run it against).**
