@@ -5557,3 +5557,59 @@ this alone — nothing changed from yesterday's identical gate finding.
 **Verdict: nothing to review. No draft read, no file moved to
 `content/approved/`, no link checked, no fact checked, `prose_gate.py` not
 run (nothing to run it against).**
+
+## WRITER run — 25 December 2026 — NOTHING DRAFTED
+
+Fresh session. Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+today's `content/COMMISSIONS.md` (lead Track 2 commission
+`toronto-charity-news-2026-12-25`, plus carried Track 3 rows #6
+`volunteer-opportunities-toronto-students`, #9 `donate-furniture-toronto`,
+#10 `donate-hair-toronto`, all four already marked "Confirmed blocked this
+session" in the commission's own text), `content/CLIENT.md` (the brief, the
+five faults, the category-link restriction), this file's tail through 24
+December's Commission/Writer/Designer/Gate entries (all four "NOTHING
+DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW"). `HOW_TO_WRITE.md`,
+`RULINGS.md`, `GUIDE_ARTICLE_SPEC.md`, `COPY_STANDARD.md`,
+`CONTENT_THINKING.md`, `RESEARCH_RULES.md` and `BANNED_WORDS.md` carry
+nothing new for this site since today's Commission already checked
+`RULINGS.md` through 25 December (the listing-overviews shingle-script
+finding, a TorontoProperty surface, not this one).
+
+Independently re-verified rather than trusted from today's Commission: an
+`env` presence check (`env | grep -E
+'^(DATABASE_URL|ANTHROPIC_API_KEY|RESEND_API_KEY)='`) found all three
+absent (no match, grep exit 1). `curl -sS -m 10` to
+`https://toronto-charities.ca/` and to Track 2's own source,
+`https://news.google.com/rss/search?q=toronto+charity`, both returned exit
+56, `CONNECT tunnel failed, response 403` (HTTP 000); the agent-proxy
+diagnostic reads `connect_rejected`, "this session's network settings
+don't allow this host," for both alike — the same blanket signature as
+every weekday session since 21 October (R-192), not a site- or
+feed-specific failure. `ls content/drafts content/approved content/images`
+— none of the three exist. Working tree was clean at `ef1cdef` (today's
+Commissioning commit) before this entry.
+
+The lead Track 2 commission needs the Google News RSS feed and the named
+outlets' own feeds to find any item at all, plus a live slug check per
+item named. The three carried Track 3 rows each need a live fetch of the
+named charity's own site for their load-bearing facts and a live slug
+check against the sitemap or `DATABASE_URL` before any profile link. All
+three routes — general web egress, the Track 2 source specifically, and
+`DATABASE_URL` — are the ones this session cannot reach, so no item can
+get an outlet citation or a `research/facts/` row, no slug can be
+confirmed, and no draft can be written that would survive the "no outlet,
+no item" rule or the slug rule. Per content-writer.md's cost discipline
+("Exit early and say so"), stopping here rather than fabricating a draft
+against any of them.
+
+Not re-raising R-192 or R-485 separately — both already carried and dated
+in today's Commission (R-192's next named re-raise point stays 29
+December; R-485 is Richard's separate overdue billing decision). This
+entry is additive evidence for the same block, matching the reasoning of
+every Commission/Writer/Designer/Gate entry since it began. No push
+notification sent for this alone, same reasoning as every prior entry in
+this run.
+
+**Verdict: nothing drafted. No file written to `content/drafts/`, no
+`research/facts/` row added, no cluster marked `drafted` in `QUEUE.md`, no
+Track 2/Track 3 item written.**
