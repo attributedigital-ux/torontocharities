@@ -3,37 +3,39 @@
 Weekly tracks run on a schedule, not from this queue. The queue holds
 evergreen clusters only, `ready` since Richard said go on 13 Oct 2026.
 Head-term data: Ahrefs matching-terms, country CA, 13 Oct 2026 (terms=all).
-Score = volume ÷ (KD+1). Re-ranked 21 Dec 2026 against
+Score = volume ÷ (KD+1). Re-ranked 28 Dec 2026 against
 `research/ahrefs/clusters.json` (terms=questions pull, same eight seed
-keywords, eleventh pull on this cache — 13 Oct all-terms, 19 Oct questions,
+keywords, twelfth pull on this cache — 13 Oct all-terms, 19 Oct questions,
 26 Oct questions, 2 Nov questions, 9 Nov questions, 16 Nov questions, 23
-Nov questions, 30 Nov questions, 7 Dec questions, 14 Dec questions, this
-one; see research/EVIDENCE.md) and against `content/published/`
-(live-guides check: WebFetch to `https://toronto-charities.ca/guides/` was
-attempted this run and failed with `getaddrinfo ENOTFOUND` — the same
-egress fault as every prior attempt, R-192, still open per
-`attribute-brain/todo/toronto-charities.md`; no `research/gsc/` snapshot
-exists either. "Published" below is read from the repo's own
-`content/published/*.json`, unchanged since 19 Oct, nothing has published
-since 13 Oct).
+Nov questions, 30 Nov questions, 7 Dec questions, 14 Dec questions, 21 Dec
+questions, this one; see research/EVIDENCE.md) and against
+`content/published/` (live-guides check: WebFetch to
+`https://toronto-charities.ca/guides/` was attempted this run and failed
+with `getaddrinfo ENOTFOUND` — the same egress fault as every prior
+attempt, R-192, still open per `attribute-brain/todo/toronto-charities.md`;
+no `research/gsc/` snapshot exists either. "Published" below is read from
+the repo's own `content/published/*.json`, unchanged since 19 Oct, nothing
+has published since 13 Oct).
 
-No row's Status or Score changes this pull. Three readings cleared this
-cache's own three-consecutive-pull settle bar for the first time this run:
-row #7's own head term ("where to donate books toronto") held difficulty 7
-for a third consecutive pull (7 Dec, 14 Dec, 21 Dec); row #9's KD10
-reading (first seen 7 Dec, breaking a five-pull hold at KD0) held for a
-third consecutive pull, volume steady at 90; and "where to volunteer in
-toronto" (inside row #1/#3's fold) held difficulty 15 for a third
-consecutive pull. Row #4's own head term ("where to donate clothes
-toronto") held its difficulty-3 reading for a second consecutive pull, one
-more needed to settle. "How to volunteer in toronto" and "where can i
-volunteer in toronto" (same fold) held their prior readings for a fifth
-and fourth consecutive pull respectively — already settled, holding
-further. Ahrefs relabelled row #9's parent_topic from "donate furniture
-with free pick up toronto" to "furniture bank" this pull: a tool-side
-label change, not a new term or a score change. See research/EVIDENCE.md.
-Rows #1, #5, #6, #8, #10 were not in today's seed keywords and stay as
-last ranked.
+No row's Status or Score changes this pull. Row #4's own head term
+("where to donate clothes toronto") held its difficulty-3 reading for a
+third consecutive pull (14 Dec, 21 Dec, 28 Dec), clearing this cache's
+own three-pull settle bar for the first time — the resting value is no
+longer in question. Row #7's head term and row #9's KD10 reading, both
+settled 21 Dec, held a fourth consecutive pull (7/14/21/28 Dec) each,
+holding further. "Where to volunteer in toronto" (inside row #1/#3's
+fold) likewise held its settled difficulty-15 reading a fourth
+consecutive pull. "Where can i volunteer in toronto" (same fold) held
+difficulty 22 a fifth consecutive pull. One reading moved off a long
+hold for the first time this run: "how to volunteer in toronto" (same
+fold) broke its five-pull hold at difficulty 24, reading 22 this pull —
+one reading, not yet a new pattern, no row/status/score change. A
+second secondary variant also moved off a long hold: "where to donate
+clothes in toronto" read difficulty 5 this pull after holding 1 for
+several prior pulls — again one reading, watch next pull. Ahrefs's
+"furniture bank" relabel of row #9's parent_topic (made 21 Dec) held
+stable this pull. See research/EVIDENCE.md. Rows #1, #5, #6, #8, #10 were
+not in today's seed keywords and stay as last ranked.
 
 | # | Cluster (primary keyword) | Slug | Vol/mo | KD | Score | Status |
 |---|---|---|---|---|---|---|
@@ -52,13 +54,15 @@ last ranked.
 
 No new cluster surfaced this pull: every question-phrased term under the
 eight seed keywords maps to a parent_topic already on this table (see
-clusters.json), the eleventh pull running with this result. No row's
-status changed. Row #7's own head term cleared this cache's three-pull
-settle bar (difficulty 7 held 7 Dec, 14 Dec, 21 Dec); row #9's KD10
-reading cleared it too (held 7 Dec, 14 Dec, 21 Dec, volume steady at 90);
-"where to volunteer in toronto" (inside row #1/#3's fold) also cleared it
-(difficulty 15 held three pulls running). Row #4's own head term held its
-difficulty-3 reading a second time (90), one more pull from settled.
-"How to volunteer in toronto" and "where can i volunteer in toronto"
-(same fold) held their already-settled readings further. None of this
-changes a score or status (see research/EVIDENCE.md).
+clusters.json), the twelfth pull running with this result. No row's
+status changed. Row #4's own head term cleared this cache's three-pull
+settle bar this run (difficulty 3 held 14 Dec, 21 Dec, 28 Dec) — the last
+row on this table still mid-settle as of 21 Dec, now settled. Row #7's
+head term, row #9's KD10 reading, and "where to volunteer in toronto"
+(inside row #1/#3's fold), all settled 21 Dec, each held a fourth
+consecutive pull. "Where can i volunteer in toronto" (same fold) held a
+fifth. "How to volunteer in toronto" (same fold) broke its five-pull hold
+at difficulty 24, reading 22 this pull — one reading, not yet a pattern.
+"Where to donate clothes in toronto" (row #4's secondary variant) also
+moved off a long-held value (1 → 5) — one reading, watch next pull. None
+of this changes a score or status (see research/EVIDENCE.md).
