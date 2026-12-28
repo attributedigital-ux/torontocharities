@@ -1,142 +1,161 @@
-# Commissions — 25 December 2026 (Friday)
+# Commissions — 28 December 2026 (Monday)
 
-Written by the editor, commissioning run. Friday is a fixed-track day per
-`CLIENT.md`: the lead commission below is **"Toronto charity news this
-week"**, not a queue guide. The three evergreen Track 3 rows (#6, #9, #10)
-are carried forward unchanged beneath it, same convention as every prior day
-since 16 December — a writer session that finally gets a working
-`DATABASE_URL` or open egress has a complete, actionable brief for all four
-pieces the moment it opens. Replaces 24 December's file in full.
+Written by the editor, commissioning run. Monday is a fixed-track day per
+`CLIENT.md`: the lead commission below is **"This week's charity events in
+Toronto"** (Track 1), built from what the live site itself lists at
+`https://toronto-charities.ca/charity-events-toronto/`, not a queue guide.
+The three evergreen Track 3 rows (#6, #9, #10) are carried forward unchanged
+beneath it, same convention as every prior day since 16 December — a writer
+session that finally gets a working `DATABASE_URL` or open egress has a
+complete, actionable brief for all four pieces the moment it opens. Replaces
+25 December's file in full (26–27 December: no commissioning, writer,
+designer or gate entries exist for either day — the weekend routines did not
+run or have not yet reported, per `research/EVIDENCE.md`'s own note).
 
 ## Connectivity, checked this session
 
-Independently re-verified rather than trusted from the 24 December entry:
-`git fetch origin && git checkout -B main origin/main` landed clean at
-`34f0fab` (24 December's Editor Gate commit), working tree clean, nothing to
-commit before this run. `env | grep -E
-'^(DATABASE_URL|ANTHROPIC_API_KEY|RESEND_API_KEY)='` found all three absent
-from this session's environment (no match, grep exit 1). `curl -sS -m 10 -o
-/dev/null -w "HTTP:%{http_code} exit:%{exitcode}"` to
-`https://toronto-charities.ca/`, a neutral control host
-(`https://example.com/`), and `https://news.google.com/rss/search?q=toronto+charity`
-(Track 2's own source) all returned exit 56, `CONNECT tunnel failed,
-response 403` (HTTP 000) — the agent-proxy diagnostic reads
-`connect_rejected`, "this session's network settings don't allow this
-host," for all three alike, the identical blanket signature as every
-weekday session since 21 October (R-192), confirmed again rather than
-assumed. Per `/root/.ccr/README.md`'s own instruction ("403 ... most often
-the destination host is not allowed for this session ... don't test which
-hosts work"), no further hosts were probed once the pattern repeated a
-third time. `ls content/drafts content/approved content/images` — none of
-the three exist. No `content/EXPERT-INPUT.md` exists either.
+Independently re-verified rather than trusted from the 25 December entry:
+`git log -1` landed on `35bfb71` (today's Researcher Ahrefs-repull commit),
+working tree clean, nothing to commit before this run. `env | grep -E
+'^(DATABASE_URL|ANTHROPIC_API_KEY|RESEND_API_KEY|NEXTAUTH)='` found all four
+absent from this session's environment (no match, grep exit 1). `curl -sS
+-m 10 -o /dev/null -w "HTTP:%{http_code} exit:%{exitcode}"` to
+`https://toronto-charities.ca/`, `https://toronto-charities.ca/charity-events-toronto/`
+(this issue's own named source) and `https://example.com/` (a neutral
+control host) all returned exit 56, `CONNECT tunnel failed, response 403`
+(HTTP 000) — the agent-proxy diagnostic reads `connect_rejected`, "this
+session's network settings don't allow this host," for all three alike, the
+identical blanket signature as every weekday session since 21 October
+(R-192), confirmed again rather than assumed. Per `/root/.ccr/README.md`'s
+own instruction ("403 ... most often the destination host is not allowed for
+this session ... don't test which hosts work"), no further hosts were
+probed once the pattern repeated a third time. `ls content/drafts
+content/approved content/images` — none of the three exist. No
+`content/EXPERT-INPUT.md` exists either.
 
-This is 73 days since 13 October by independent date-diff (`date -d
-"2026-12-25" - date -d "2026-10-13"`), with zero drafts produced in that
+This is 76 days since 13 October by independent date-diff (`date -d
+"2026-12-28" - date -d "2026-10-13"`), with zero drafts produced in that
 span per `research/editlog/EDITLOG.md`'s unbroken run of "NOTHING
-DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW" entries through 24
-December's gate run. A commission is a brief, not a draft, and does not
-itself need live egress, so today's commissions — the fixed Friday news
-issue and the three carried evergreen rows — are written in full below
-regardless; none can clear its facts-needed section until the block lifts.
+DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW" entries through 25
+December's gate run (the latest on file; no entries for 26 or 27 December).
+A commission is a brief, not a draft, and does not itself need live egress,
+so today's commissions — the fixed Monday events issue and the three
+carried evergreen rows — are written in full below regardless; none can
+clear its facts-needed section until the block lifts.
 
 ## What the last ten EDITLOG entries say the writer keeps getting wrong
 
-Checked `research/editlog/EDITLOG.md`'s tail through 24 December (the latest
-entries on file): the last ten entries (Commission/Writer/Designer/Gate, 23
-and 24 December) are every one "NOTHING DRAFTED"/"NOTHING TO DESIGN"/"NOTHING
-TO REVIEW," because nothing has drafted since 13 October — there is no new
-prose fault specific to this writer's own output this run, since the writer
-has produced no output to fault since the block began. The standing lessons
-already folded into every "do not claim" list below are unchanged: the
-bare-intensifier family ("real"/"genuine(ly)"/"actually"/"actual") reaching
-headings as well as body text (RULINGS 2026-12-17), the five faults named
-directly in `CLIENT.md` (unsourced superlatives, invented beliefs about the
-reader, invented numbers/comparisons, unchecked claims about our own site,
-FAQ-restating H2s), the category-link restriction (R-170), the verb-on-object
-ban, the no-metaphor ruling (2026-12-06), and the failed-probe phrasing rule
-(2026-11-16). Checked `RULINGS.md` from 24 December through its latest entry
-(25 December, the listing-overviews shingle-script self-report finding):
-both entries are TorontoProperty-surface findings; neither targets this site
-by name, its researcher brief, scoring method or cannibalisation map.
+Checked `research/editlog/EDITLOG.md`'s tail through 25 December (the latest
+entries on file — Writer/Designer/Gate for 23, 24 and 25 December, ten
+entries in all; no entries for 26 or 27 December): every one is "NOTHING
+DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW," because nothing has
+drafted since 13 October — there is no new prose fault specific to this
+writer's own output this run, since the writer has produced no output to
+fault since the block began. The standing lessons already folded into every
+"do not claim" list below are unchanged: the bare-intensifier family
+("real"/"genuine(ly)"/"actually"/"actual") reaching headings as well as body
+text (RULINGS 2026-12-17), the five faults named directly in `CLIENT.md`
+(unsourced superlatives, invented beliefs about the reader, invented
+numbers/comparisons, unchecked claims about our own site, FAQ-restating
+H2s), the category-link restriction (R-170), the verb-on-object ban, the
+no-metaphor ruling (2026-12-06), and the failed-probe phrasing rule
+(2026-11-16). Checked `RULINGS.md` from 25 December through its latest entry
+(28 December, the demand/expectation-inference finding): all entries in this
+window are TorontoProperty-surface findings (listing-overviews shingle
+script and its false-positive gap, a CTA-disguise signature, a
+self-report-vs-run-to-completion finding, a demand/expectation inference);
+none target this site by name, its researcher brief, scoring method or
+cannibalisation map.
 
-## Weekly Track 2 (fixed, today's lead commission)
+## Weekly Track 1 (fixed, today's lead commission)
 
-### Commission: Toronto charity news this week
+### Commission: This week's charity events in Toronto
 
-**Slug:** `toronto-charity-news-2026-12-25`
-**Cluster / intent tier:** Weekly Track 2 (`CLIENT.md`), fixed Friday issue —
+**Slug:** `charity-events-toronto-week-of-2026-12-28`
+**Working title:** Toronto charity events, week of 28 December 2026
+**Cluster / intent tier:** Weekly Track 1 (`CLIENT.md`), fixed Monday issue —
 not a queue row, no QUEUE.md status to mark.
 
-**The angle, in one sentence:** a dated digest, five to twelve items, of what
-actually happened this week involving a Toronto charity — reported by a real
-outlet, with a link to that outlet and to the charity's own profile on this
-site.
+**The angle, in one sentence:** a dated, grouped-by-day list of every
+charity event actually running in Toronto over the next seven days, each one
+confirmed against what the live site itself currently lists at
+`/charity-events-toronto/`, with a link to its Eventbrite page and, where
+the organiser resolves to a profile, its charity profile.
 
-**Who it is for:** someone in Toronto who wants to know what happened to a
-charity they know, or who follows charity news generally; also the named
-charity's own staff, who may share a page that names them.
+**Who it is for:** someone in Toronto deciding what to go to this week; also
+the named charity's own staff, who may share a page that lists their event.
 
 **What it must answer:**
-1. What happened — one or two plain sentences per item, no commentary, no
-   filler between entries, dated in full with the year.
-2. Which outlet reported it, linked, every time.
-3. Which charity it concerns, and does that charity have a resolvable slug
-   on this site — if yes, linked to `/profile/<slug>/`; if the slug does not
-   resolve, the charity is named without a link.
-4. Is the item itself citable to the outlet — `CLIENT.md`'s rule applies
-   directly: no outlet, no item.
+1. What is running this week, grouped by day, in date order starting
+   Monday 28 December 2026?
+2. For each event: date, time, place, what it is, and cost.
+3. Where is the Eventbrite page for each event, linked every time (`CLIENT.md`:
+   "every upcoming event has one")?
+4. Which charity organises or hosts it, and does that charity have a
+   resolvable slug on this site — if yes, linked to `/profile/<slug>/`; if
+   not, the organiser is named exactly as given, without a link.
+5. Is each event still actually listed live on
+   `https://toronto-charities.ca/charity-events-toronto/` at the time of
+   writing — this issue reports what the site lists this week, not a
+   remembered or cached list from a prior pull.
 
 **Links it must earn:**
-- The reporting outlet, for every single item — Toronto Star, CBC Toronto,
-  CP24, Globe and Mail, BlogTO, Toronto Life, The Philanthropist, Future of
-  Good, CharityVillage, or whichever outlet actually carried the story.
+- The Eventbrite page, for every single event.
 - The named charity's `/profile/<slug>/`, slug confirmed against the live
-  sitemap or database before linking; an unresolved slug is named without a
-  link.
+  sitemap or database before linking; an unresolved slug means the
+  organiser is named without a link.
+- `/charity-events-toronto/` itself once, as the page this dated issue
+  supports (`CLIENT.md`: the evergreen term this site is chasing).
 - `/category/social-services/` only where verified for that specific
   charity (R-170 still open) — no other category page.
-- No sister-site link unless a specific story is genuinely tied to a
+- No sister-site link unless a specific event is genuinely tied to a
   torontoproperty.ca neighbourhood.
 
 **Facts needed and where they come from:**
-- The items themselves — Google News RSS for "Toronto charity," "nonprofit,"
-  "food bank," "fundraiser," "foundation," plus the nine named outlets' own
-  feeds, exactly as `CLIENT.md`'s Track 2 spec states. No other source.
-- Each named charity's slug, confirmed against the live sitemap or `DB`
-  before linking.
-- An event reported this way belongs on the Track 1 events source list, not
-  in this issue (`CLIENT.md`: "An event found anywhere else goes to the
-  events source list, never into an issue").
+- The event list itself — read live from
+  `https://toronto-charities.ca/charity-events-toronto/` per this issue's
+  own named source, or equivalently the `events` table (every approved event
+  starting in the next seven days, per `CLIENT.md`'s Track 1 spec) if
+  `DATABASE_URL` is the route that opens first. Either route gives the same
+  underlying data; the commission does not require both, only one.
+- Each event's charity match and slug, confirmed against the live sitemap or
+  `DB` before linking.
+- The Eventbrite image of the lead event, for the issue's own image slot
+  (`CLIENT.md`: "no generated hero" for this track) — pulled from the same
+  live fetch, not invented.
 Confirmed blocked this session (see Connectivity above): neither
-`DATABASE_URL` nor general web egress — including the Google News RSS
-endpoint this issue is built from — is reachable. Nothing here can be
-drafted until one of the two opens.
+`DATABASE_URL` nor general web egress — including the named live page itself
+— is reachable. Nothing here can be drafted until one of the two opens.
 
 **Do not claim:**
-- No item without an outlet link. `CLIENT.md`: "Nothing a researcher cannot
-  cite to an outlet. No outlet, no item."
-- No invented development, quote, figure or outcome beyond what the cited
-  outlet itself reports.
+- No event that is not actually listed live on
+  `/charity-events-toronto/` (or the `events` table) at the time of
+  writing — no invented event, date, time, cost or location, and no event
+  carried over from a prior week's issue without re-confirming it is still
+  upcoming.
+- No charity match guessed: an organiser whose slug does not resolve is
+  named exactly as given, never linked.
 - No commentary, no adjective about the cause, no filler sentence between
-  entries — a dated list, not a write-up.
-- No unsourced superlative about any charity named.
+  entries — a dated list grouped by day, not a write-up.
+- No unsourced superlative about any charity or event named.
 - No bare "real"/"genuine(ly)"/"actually"/"actual" as filler, including in
   any heading.
 - No verb on an object or process (RULINGS 2026-10-18, 2026-11-03,
-  2026-11-21, 2026-12-06): nothing a charity, story or page "sits," "holds,"
+  2026-11-21, 2026-12-06): nothing a charity, event or page "sits," "holds,"
   "carries," "decides," "shows" or "tells." Name the person, or state the
   fact plainly.
 - No metaphor at any time (RULINGS 2026-12-06).
-- A failed probe (a feed that would not load, a story that could not be
-  confirmed) is "I could not reach it," never "it does not exist" or silent
-  omission dressed as a complete week (RULINGS 2026-11-16).
+- A failed probe (the live page not loading, an event's details
+  unconfirmable) is "I could not reach it," never "it does not exist" or a
+  silently thinner week dressed as complete (RULINGS 2026-11-16).
 - No category-page link beyond `/category/social-services/`, verified
   per-charity (R-170).
-- Fewer than five genuine items is not padded to five with anything
-  uncited; if the week's real total is under five, say so rather than
-  invent an item.
+- An event reported by an outlet rather than listed on the site belongs on
+  the Track 2 source list, never in this issue (`CLIENT.md`: the reverse
+  rule for the opposite case applies symmetrically — this issue is the live
+  listing, not the news digest).
 
-## Evergreen Track 3 — carried forward unchanged from 24 December
+## Evergreen Track 3 — carried forward unchanged from 25 December
 
 ### Commission: Volunteer opportunities in Toronto for students
 
@@ -213,12 +232,12 @@ drafted until one of the two opens.
 
 **Slug:** `donate-furniture-toronto`
 **Cluster / intent tier:** Evergreen Track 3, queue row #9. Carried forward
-unchanged: "where to donate furniture toronto" now holds KD10/vol90 for a
-fourth consecutive pull (7 Dec → 14 Dec → 21 Dec, having cleared the
-researcher cache's own three-pull settle bar on 21 December); WINNABLE NOW
-carried forward on the 2 November SERP-weakness evidence (lowest incumbent
-DR35, the real constraint being an AI Overview, a local pack and a PAA box
-outranking the first organic result, not a strong competitor).
+unchanged: "where to donate furniture toronto" was not among this week's
+eight seed keywords, so its reading stands as last ranked (KD10/vol90,
+settled across three prior pulls); WINNABLE NOW carried forward on the 2
+November SERP-weakness evidence (lowest incumbent DR35, the real constraint
+being an AI Overview, a local pack and a PAA box outranking the first
+organic result, not a strong competitor).
 
 **The angle, in one sentence:** a dated list of which Toronto charities
 currently accept furniture donations, what condition they require it in, and
@@ -335,7 +354,7 @@ egress is reachable. Nothing here can be drafted until one of the two opens.
 
 ## Standing rules for every commission above
 
-Unchanged since 4 November, including rulings through 25 December:
+Unchanged since 4 November, including rulings through 28 December:
 - `CLIENT.md`'s five faults apply directly.
 - Bare-intensifier family ("real"/"genuine(ly)"/"actually"/"actual") deleted
   as filler, never reworded, unless the sentence draws an explicit contrast
@@ -368,16 +387,16 @@ Unchanged since 4 November, including rulings through 25 December:
 
 ## For Richard
 
-**R-192 (egress/`DATABASE_URL`) — not re-raised in full today.** 22 December
-was the named re-raise point (set 16 December, reconfirmed 17 and 21
-December); 23 December moved the next point to 29 December rather than
-writing another identical entry. Two days on, nothing has moved — today's own
-independent check (see Connectivity above), run against the Track 2 news
-source itself as well as the site and a control host, stands as this cycle's
-re-confirmation. Next named re-raise point stays **29 December**.
+**R-192 (egress/`DATABASE_URL`) — not re-raised in full today.** 23
+December moved the next re-raise point to 29 December (set 16 December,
+reconfirmed 17, 21 and 23 December); that point is tomorrow, not today.
+Today's own independent check (see Connectivity above), run against the
+Track 1 events source itself as well as the site and a control host, stands
+as this cycle's re-confirmation. Next named re-raise point stays
+**29 December**.
 
 **R-485 (Neon billing), carried, not re-derived.** Added 18 December, due 21
-December, now four days overdue, unresolved — the same recurring Neon
+December, now a week overdue, unresolved — the same recurring Neon
 month-end compute-allowance pattern closed and reopened five times before
 (R-026/R-193/R-213/R-335). The static rebuild means the four published
 guides don't touch Neon per view, but every commission in this file links
