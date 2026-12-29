@@ -5755,6 +5755,61 @@ since 13 October with zero drafts.
 `research/facts/` row added, no cluster marked `drafted` in `QUEUE.md`, no
 Track 1/Track 3 item written.**
 
+## WRITER run — 29 December 2026 — NOTHING DRAFTED
+
+Fresh session. Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+today's `content/COMMISSIONS.md` (the three carried Track 3 rows #6
+`volunteer-opportunities-toronto-students`, #9 `donate-furniture-toronto`,
+#10 `donate-hair-toronto`, all three already marked "Confirmed blocked
+this session" in the commission's own text, which also independently
+re-verified the block today and re-raises R-192 "today is the named
+point"), `content/CLIENT.md` (the brief, the five faults, the
+category-link restriction), this file's tail through 28 December's
+Writer/Designer/Gate entries (all three "NOTHING DRAFTED"/"NOTHING TO
+DESIGN"/"NOTHING TO REVIEW"). `HOW_TO_WRITE.md`, `RULINGS.md`,
+`GUIDE_ARTICLE_SPEC.md`, `COPY_STANDARD.md`, `CONTENT_THINKING.md`,
+`RESEARCH_RULES.md` and `BANNED_WORDS.md` carry nothing new for this
+site: `RULINGS.md`'s latest entries (through 29 December, the
+demand/expectation-inference script build) are all TorontoProperty-surface
+findings, none naming this site, its brief, its scoring method or its
+cannibalisation map.
+
+Independently re-verified rather than trusted from today's Commission:
+`curl -sS -m 10` to `https://toronto-charities.ca/`, to
+`https://toronto-charities.ca/profile/`, and to `https://example.com/` as
+a neutral control host all returned exit 56, `CONNECT tunnel failed,
+response 403` (HTTP 000); the agent-proxy diagnostic reads
+`connect_rejected`, "this session's network settings don't allow this
+host," for all three alike — the same blanket signature as every weekday
+session since 21 October (R-192), not a site-specific fault. An `env`
+presence check for `DATABASE_URL`, `ANTHROPIC_API_KEY` and
+`RESEND_API_KEY` found none present (no match). Working tree was clean at
+`f73ade7` (today's Commissioning commit) before this entry.
+
+Each of the three carried rows needs a live fetch of the named charity's
+own site for its load-bearing facts (student volunteer streams and
+hour-confirmation policy; furniture pickup/condition rules; hair-donation
+length and preparation requirements) and a live slug check against the
+sitemap or `DATABASE_URL` before any profile link. Both routes this
+session would need — general web egress and `DATABASE_URL` — are
+unreachable, so no claim can get a `research/facts/` row and no slug can
+be confirmed. Per content-writer.md's cost discipline ("Exit early and
+say so") and hard rule ("A claim without a facts row does not ship"),
+stopping here rather than fabricating a draft against either.
+
+Not re-raising R-192 or R-485 separately — both already carried and dated
+in today's Commission, which is itself the named 29 December re-raise
+point set 16 December. This entry is additive evidence for the same
+block, matching the reasoning of every Commission/Writer/Designer/Gate
+entry since it began 13 October (the 78th calendar day). No push
+notification sent for this alone — nothing changed from 28 December's
+identical writer finding, and R-192 already has its own tracked re-raise
+schedule that today's Commission has already actioned.
+
+**Verdict: nothing drafted. No file written to `content/drafts/`, no
+`research/facts/` row added, no cluster marked `drafted` in `QUEUE.md`, no
+Track 3 item written.**
+
 ## DESIGNER run — 28 December 2026 — NOTHING TO DESIGN
 
 Fresh session. Read `attribute-brain/wiki/agents/content-designer.md` and
