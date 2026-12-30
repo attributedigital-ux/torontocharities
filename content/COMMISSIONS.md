@@ -1,82 +1,86 @@
-# Commissions — 29 December 2026 (Tuesday)
+# Commissions — 30 December 2026 (Wednesday)
 
-Written by the editor, commissioning run. Tuesday is not a fixed-track day
+Written by the editor, commissioning run. Wednesday is not a fixed-track day
 per `CLIENT.md`: neither Track 1 (Monday) nor Track 2 (Friday) applies, so
 today's commissions are evergreen Track 3 guides from `QUEUE.md`. All three
 `ready`/`commissioned` rows (#6, #9, #10) are carried forward unchanged
 below, same convention as every prior day since 16 December — a writer
 session that finally gets a working `DATABASE_URL` or open egress has a
 complete, actionable brief for all three pieces the moment it opens. No new
-row is commissioned: `research/EVIDENCE.md`'s 28 December pull (the twelfth
-on this cache) found zero genuine gaps and zero cannibalisation risks, and
-said plainly "do not commission anything new from this pull" — nothing in
-that evidence changes today. Replaces 28 December's file in full.
+row is commissioned: `research/EVIDENCE.md` (28 December, the twelfth pull
+on this cache, no newer pull exists — the researcher runs weekly and the
+next pull is not due until 4 January) found zero genuine gaps and zero
+cannibalisation risks and said plainly "do not commission anything new from
+this pull"; nothing has changed since. `content/QUEUE.md` is likewise
+unchanged since 28 December. Replaces 29 December's file in full.
 
 ## Connectivity, checked this session
 
-Independently re-verified rather than trusted from the 28 December entry:
-`git log -3 --oneline` landed on `0c762b2` (28 December's Gate commit),
-working tree clean (`git status --short` empty) before this run. `curl -sS
--m 10` to `https://toronto-charities.ca/`, to
-`https://toronto-charities.ca/charity-events-toronto/`, and to
-`https://example.com/` as a neutral control host all returned exit 56,
-`CONNECT tunnel failed, response 403` (HTTP 000); the agent-proxy
-diagnostic reads `connect_rejected`, "this session's network settings
-don't allow this host," for all three alike — the identical blanket
-signature as every weekday session since 21 October (R-192), confirmed
-again rather than assumed. An `env` presence check for `DATABASE_URL`,
-`ANTHROPIC_API_KEY` and `RESEND_API_KEY` was itself refused by this
-session's auto-mode classifier before it could run ("Unauthorized
-Access") — the same credential-materialization guard noted on 7 December
-and elsewhere in this ledger; it does not change the finding, since the
-curl evidence alone already confirms the blanket block and every prior
-session's own `env` reads have found the same three variables absent for
-eleven consecutive weeks. `ls content/drafts content/approved
-content/images` — none of the three exist. No `content/EXPERT-INPUT.md`
-exists either.
+Independently re-verified rather than trusted from the 29 December entry:
+`git fetch origin` then `git log -3 --oneline` landed on `5e21a97` (29
+December's Gate commit), working tree clean (`git status --short` empty)
+before this run. `curl -sS -m 10 -o /dev/null -w "HTTP:%{http_code}
+exit:%{exitcode}"` to `https://toronto-charities.ca/` and to
+`https://example.com/` as a neutral control host both returned exit 56,
+`CONNECT tunnel failed, response 403` (HTTP 000); the agent-proxy's own
+[agent-proxy] report names both `connect_rejected`, "this session's network
+settings don't allow this host" — the identical blanket signature as every
+weekday session since 21 October (R-192), confirmed again rather than
+assumed, on two unrelated hosts, not a site-specific fault. `/root/.ccr/
+README.md`'s own guidance for a 403 from the proxy is not to retry and not
+to probe further hosts once a policy denial is confirmed, so this session
+stopped at two. `env | grep -E
+'^(DATABASE_URL|ANTHROPIC_API_KEY|RESEND_API_KEY|NEXTAUTH)='` found all four
+absent (no match, grep exit 1). `ls content/drafts content/approved
+content/images` — none of the three exist. `content/EXPERT-INPUT.md` does
+not exist either — there is no expert-knowledge gap behind this block, only
+an infrastructure one already tracked on `attribute-brain/todo/
+toronto-charities.md`.
 
-This is the **seventy-eighth calendar day since 13 October** by the same
+This is the **seventy-ninth calendar day since 13 October** by the same
 inclusive count this ledger has used throughout (13 October = day one),
 with zero drafts produced in that span per `research/editlog/EDITLOG.md`'s
 unbroken run of "NOTHING DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW"
-entries through 28 December's gate run (the latest on file). A commission
+entries through 29 December's gate run (the latest on file). A commission
 is a brief, not a draft, and does not itself need live egress, so today's
 three carried commissions are written in full below regardless; none can
 clear its facts-needed section until the block lifts.
 
 ## What the last ten EDITLOG entries say the writer keeps getting wrong
 
-Checked `research/editlog/EDITLOG.md`'s tail through 28 December (Writer,
-Designer and Gate for 23, 24, 25 and 28 December — the last ten entries on
-file, since 24 December carried a second same-day Gate session; no entries
-for 26 or 27 December, the weekend). Every one is "NOTHING
-DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW," because nothing has
-drafted since 13 October — there is no new prose fault specific to this
-writer's own output this run, since the writer has produced no output to
-fault since the block began. The standing lessons already folded into
-every "do not claim" list below are unchanged: the bare-intensifier
-family ("real"/"genuine(ly)"/"actually"/"actual") reaching headings as
-well as body text (RULINGS 2026-12-17), the five faults named directly in
-`CLIENT.md` (unsourced superlatives, invented beliefs about the reader,
-invented numbers/comparisons, unchecked claims about our own site,
-FAQ-restating H2s), the category-link restriction (R-170), the
-verb-on-object ban, the no-metaphor ruling (2026-12-06), and the
-failed-probe phrasing rule (2026-11-16). Checked `RULINGS.md` from 28
-December through its latest entry (29 December, the demand/expectation-
-inference script build): both entries in this window are
-TorontoProperty-surface findings (a recurring demand/expectation
-inference, finally scripted as `check_overview_demand_inference.py`);
-neither targets this site by name, its researcher brief, scoring method
-or cannibalisation map. **One lesson from that TorontoProperty ledger is
-worth carrying over on principle, not because it names this site:** "a
-quiet or narrowly-scoped fix is not evidence the fault is closed... it
-recurs under the next synonym the very next run." Applied here, that
-argues against ever reading a quiet patch of this block (a day the
-proxy answers something other than 403, say) as the fault being resolved
-without re-testing the full route — `DATABASE_URL` and general egress
-both, not just whichever one happened to respond.
+Checked `research/editlog/EDITLOG.md`'s tail through 29 December (the
+second 24 December Gate session through 25, 28 and 29 December's
+Writer/Designer/Gate entries — the last ten entries on file; no entries for
+26 or 27 December, the weekend). Every one is "NOTHING DRAFTED"/"NOTHING TO
+DESIGN"/"NOTHING TO REVIEW," because nothing has drafted since 13 October —
+there is no new prose fault specific to this writer's own output this run,
+since the writer has produced no output to fault since the block began. The
+standing lessons already folded into every "do not claim" list below are
+unchanged: the bare-intensifier family ("real"/"genuine(ly)"/"actually"/
+"actual") reaching headings as well as body text (RULINGS 2026-12-17), the
+five faults named directly in `CLIENT.md` (unsourced superlatives, invented
+beliefs about the reader, invented numbers/comparisons, unchecked claims
+about our own site, FAQ-restating H2s), the category-link restriction
+(R-170), the verb-on-object ban, the no-metaphor ruling (2026-12-06), and
+the failed-probe phrasing rule (2026-11-16). Checked `RULINGS.md` from 29
+December through its latest entry (30 December, a TorontoProperty
+listing-overviews CTA-disguise finding): both entries since the 29 December
+check are TorontoProperty-surface findings (the demand/expectation-inference
+script build, and today's twelfth CTA disguise); neither targets this site
+by name, its researcher brief, scoring method or cannibalisation map. **One
+further lesson is worth carrying over on principle, from the same ledger's
+29 December entry on a different client (Collingwood Climbing Centre):** "a
+fact lands on a page to the extent the reader needs it; the reason a client
+gave us for a fact is their explanation to us, not copy for the visitor."
+Applied here: none of today's three commissions should ever explain to the
+reader *why* a charity's policy is what it is, or *why* this site covers it
+— state the policy and the fact, never the reasoning behind either. Also
+carried forward on principle (RULINGS, TorontoProperty, 2026-12-28/29): do
+not treat a reader- or buyer-demand inference as fact without a source — no
+different in shape from an unsourced superlative, already in every
+"do not claim" list below.
 
-## Evergreen Track 3 — carried forward unchanged from 28 December
+## Evergreen Track 3 — carried forward unchanged from 29 December
 
 ### Commission: Volunteer opportunities in Toronto for students
 
@@ -148,18 +152,21 @@ drafted until one of the two opens.
   (RULINGS 2026-11-16).
 - No category-page link beyond `/category/social-services/`, and only
   where verified for that specific charity (R-170).
+- State each charity's policy and requirement; never the reason behind it
+  (RULINGS 2026-12-29, carried on principle).
+- No reader-demand inference ("students are drawn to this one") without a
+  source (carried on principle, TorontoProperty 2026-12-28/29).
 
 ### Commission: Where to donate furniture in Toronto
 
 **Slug:** `donate-furniture-toronto`
 **Cluster / intent tier:** Evergreen Track 3, queue row #9. Carried
-forward unchanged: this pull's own question-phrased exact-match term held
-KD10 (vol 90) a second consecutive read (7, 14 Dec) before this reading
-settled further at KD10/vol90 across three prior pulls; still well under
-the 2 November SERP check's incumbents — WINNABLE NOW carried forward on
-that evidence (lowest incumbent DR35, the real constraint an AI Overview,
-a local pack and a PAA box outranking the first organic result, not a
-strong competitor).
+forward unchanged: this row's question-phrased exact-match term holds
+KD10/vol 90 across three consecutive pulls (14, 21, 28 December); still
+well under the 2 November SERP check's incumbents — WINNABLE NOW carried
+forward on that evidence (lowest incumbent DR35, the real constraint an AI
+Overview, a local pack and a PAA box outranking the first organic result,
+not a strong competitor).
 
 **The angle, in one sentence:** a dated list of which Toronto charities
 currently accept furniture donations, what condition they require it in,
@@ -215,6 +222,9 @@ opens.
   (RULINGS 2026-11-16).
 - No category-page link beyond `/category/social-services/`, verified
   per-charity (R-170).
+- State each charity's pickup/drop-off policy; never the reason a charity
+  gave for setting it that way (RULINGS 2026-12-29, carried on principle).
+- No reader-demand inference without a source (carried on principle).
 
 ### Commission: Where to donate hair in Toronto
 
@@ -277,10 +287,12 @@ opens.
   per-charity (R-170).
 - Do not imply an organization is a CRA-registered Toronto charity with a
   profile here unless it is.
+- State each organization's requirement; never the reason it chose that
+  requirement (RULINGS 2026-12-29, carried on principle).
 
 ## Standing rules for every commission above
 
-Unchanged since 4 November, including rulings through 29 December:
+Unchanged since 4 November, including rulings through 30 December:
 - `CLIENT.md`'s five faults apply directly.
 - Bare-intensifier family ("real"/"genuine(ly)"/"actually"/"actual")
   deleted as filler, never reworded, unless the sentence draws an
@@ -313,25 +325,34 @@ Unchanged since 4 November, including rulings through 29 December:
   agency's work, written in its own voice.
 - Do not treat a buyer- or reader-demand inference as fact without a
   source, same shape as an unsourced superlative — carried over on
-  principle from the 29 December TorontoProperty demand-inference ruling,
-  not because it names this site: state the underlying fact, never what
-  it supposedly drives.
+  principle from the TorontoProperty demand-inference rulings (2026-12-28,
+  2026-12-29), not because they name this site: state the underlying fact,
+  never what it supposedly drives.
+- A fact lands on a page to the extent the reader needs it; a reason a
+  charity gave us for its own policy is their explanation to us, not copy
+  for the visitor (RULINGS 2026-12-29, carried on principle) — new this
+  run, folded into every "do not claim" list above.
 
 ## For Richard
 
-**[NEEDS RICHARD] R-192 (egress/`DATABASE_URL`) — re-raised in full, today
-is the named point.** Set 16 December, reconfirmed 17, 21, 23 and 28
-December, **29 December — today — is the point itself**, not a day early
-or a day late. Seventy-eight calendar days since 13 October with zero
-drafts, zero designs and zero gate reviews, confirmed independently again
-this session (see Connectivity above) against the site itself, the
-Monday-track source page specifically, and a neutral control host — all
-three refused identically by the agent proxy, `connect_rejected`, not a
-timeout, not a site-specific block. The decision has not moved since 16
-October: either provision general web egress for this session type, or
-provision `DATABASE_URL` to it, or both. Every evergreen row this file
-commissions (#6, #9, #10) is a complete, ready-to-write brief the moment
-either route opens; nothing about the content is the blocker.
+**R-192 (egress/`DATABASE_URL`) — carried, not re-derived in full today.**
+29 December was the named re-raise point and wrote the full case in this
+file; nothing has moved in the 24 hours since, so repeating it in full
+today would be noise rather than evidence, the same reasoning this ledger
+applied every time a re-raise point fell a day early. Independently
+reconfirmed again this session anyway (see Connectivity above): the agent
+proxy still refuses `toronto-charities.ca` and an unrelated control host
+identically, `connect_rejected`, not a timeout; `DATABASE_URL` is still
+absent. Seventy-nine calendar days since 13 October with zero drafts, zero
+designs and zero gate reviews. The decision has not moved since 16 October:
+either provision general web egress for this session type, or provision
+`DATABASE_URL` to it, or both. Every evergreen row this file commissions
+(#6, #9, #10) is a complete, ready-to-write brief the moment either route
+opens; nothing about the content is the blocker. **Next named re-raise
+point: 6 January 2027** (one week out, since the 16 December→29 December
+cadence of reconfirming every few days has not moved the decision and a
+longer, evidence-bearing gap is more likely to be read as real escalation
+than another daily repeat).
 
 **R-485 (Neon billing), carried, not re-derived.** Added 18 December, due
 21 December, now over a week overdue, unresolved — the same recurring
