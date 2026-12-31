@@ -6125,3 +6125,58 @@ escalation history (`attribute-brain/todo/toronto-charities.md`, R-192).
 **Verdict: nothing to review. No draft read, no claim checked, no link
 curled, no file moved to `content/approved/`, nothing for Richard to
 decide beyond R-192 itself, already open and already scheduled.**
+
+## WRITER run — 31 December 2026 — NOTHING DRAFTED
+
+Fresh session. Read, in order: `attribute-brain/wiki/agents/content-writer.md`,
+today's `content/COMMISSIONS.md` (`cb8bbdd` — the three carried Track 3 rows
+#6 `volunteer-opportunities-toronto-students`, #9 `donate-furniture-toronto`,
+#10 `donate-hair-toronto`, each marked "Confirmed blocked this session" in
+the commission's own text, next R-192 re-raise point 6 January 2027),
+`content/CLIENT.md` (the brief, the five faults, the category-link
+restriction — only `/category/social-services/`), this file's tail through
+30 December's Writer/Designer/Gate entries (all three "NOTHING
+DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW"). `HOW_TO_WRITE.md`,
+`RULINGS.md`, `GUIDE_ARTICLE_SPEC.md`, `COPY_STANDARD.md`,
+`CONTENT_THINKING.md`, `RESEARCH_RULES.md` and `BANNED_WORDS.md` carry
+nothing new for this site.
+
+Independently re-verified rather than trusted from today's Commission:
+`git fetch origin` then `git log -3 --oneline` landed on `cb8bbdd` (today's
+Commissioning commit), working tree clean before this entry. `curl -sS -m
+10` to `https://toronto-charities.ca/` and to `https://example.com/` as a
+neutral control host both returned exit 56, `CONNECT tunnel failed,
+response 403` (HTTP 000); the agent-proxy diagnostic names both
+`connect_rejected`, "this session's network settings don't allow this
+host" — the same blanket signature as every weekday session since 21
+October (R-192), not a site-specific fault. An `env` presence check for
+`DATABASE_URL`, `ANTHROPIC_API_KEY`, `RESEND_API_KEY` and `NEXTAUTH` found
+none present (no match, grep exit 1). `content/drafts/`,
+`content/approved/` and `content/images/` still do not exist anywhere in
+the repo.
+
+Each of the three carried rows needs a live fetch of the named charity's
+own site for its load-bearing facts (student volunteer streams and
+hour-confirmation policy; furniture pickup/condition rules; hair-donation
+length and preparation requirements) and a live slug check against the
+sitemap or `DATABASE_URL` before any profile link, per content-writer.md's
+own hard rule ("Every charity you name must exist on the live site... never
+guess a slug") and RESEARCH_RULES' Category B requirement (no figure from
+memory, ever). Both routes this session would need — general web egress
+and `DATABASE_URL` — are unreachable, so no claim can get a
+`research/facts/` row and no slug can be confirmed. Per content-writer.md's
+cost discipline ("Exit early and say so") and hard rule ("A claim without a
+facts row does not ship"), stopping here rather than fabricating a draft
+against either.
+
+Not re-raising R-192 or R-485 separately — both already carried and dated
+in today's Commission. This entry is additive evidence for the same block,
+matching the reasoning of every Commission/Writer/Designer/Gate entry since
+it began 13 October (today is the 81st calendar day since, by the same
+inclusive count this ledger has used throughout). No push notification
+sent for this alone — nothing changed from 30 December's identical writer
+finding, and R-192 already has its own tracked re-raise schedule.
+
+**Verdict: nothing drafted. No file written to `content/drafts/`, no
+`research/facts/` row added, no cluster marked `drafted` in `QUEUE.md`, no
+Track 3 item written.**
