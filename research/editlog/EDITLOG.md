@@ -6223,3 +6223,55 @@ this condition already has its own tracked re-raise schedule.
 **Verdict: nothing to design. No figure drawn, no
 `content/images/PENDING.md` entry written, no file touched under
 `content/` other than this log.**
+
+## EDITOR GATE run — 31 December 2026 — NOTHING TO REVIEW
+
+Fresh session, no memory of any prior run. Read, in order:
+`attribute-brain/wiki/agents/content-editor.md` (the gate pass, section 5
+"Verdict, recorded," and the cost-discipline line), `RULINGS.md` (a direct
+grep for "R-192" returned nothing in that file itself — the ruling lives in
+`attribute-brain/todo/toronto-charities.md` and `wiki/clients/toronto-charities.md`
+instead, both read in full this run), `wiki/standards/HOW_TO_WRITE.md` and
+`wiki/standards/EDITORIAL_PASS.md`, `content/CLIENT.md` (including the
+five-faults section), `research/editlog/EDITLOG.md`'s own tail for format
+and continuity.
+
+Independently re-verified rather than trusted from today's Commissioning,
+Writer and Designer entries: `git fetch origin` found two commits past
+`cb8bbdd` (today's Commissioning run named in the task) already
+pushed before this session started — `4ae4bca` (Writer) and `5adfb49`
+(Designer); reset local `main` to `5adfb49`, clean working tree before
+this entry. `ls content/drafts content/approved content/images` — none of
+the three exist. `env | grep -E '^(DATABASE_URL|ANTHROPIC_API_KEY|RESEND_API_KEY|NEXTAUTH)='`
+— no match, grep exit 1. `curl -sS -m 10` to `https://toronto-charities.ca/`
+and to `https://example.com/` (a neutral unrelated host) both returned exit
+56, `CONNECT tunnel failed, response 403`; the agent-proxy diagnostic names
+both `connect_rejected`, "this session's network settings don't allow this
+host." A second control host, `https://github.com/`, returned a real HTTP
+response (400, not a connect failure) in the same run — confirming the
+proxy itself is up and the refusal is scoped to specific destinations, not
+a general outage, the same signature every session in this block has
+logged since 13 October (today is the 81st consecutive blocked day,
+matching this morning's Writer and Designer entries exactly).
+
+The gate's pass (`content-editor.md` §4) runs per file in `content/drafts/`:
+check each claim against its `research/facts/` row, re-fetch at least five
+sources, fetch every internal and outbound link, read the heading list,
+word-count the FAQ answers, run `prose_gate.py`. With the directory absent
+there is no file to open, no claim to check, no link to curl, no heading
+list to read, no FAQ to count, and nothing to hand to the script. Per the
+agent file's own cost discipline ("Nothing in `content/drafts/`? Stop in
+one line.") there is no pass to run. `content/approved/` is likewise
+untouched — nothing moved, nothing to move, no verdict to render on a
+draft that does not exist.
+
+Not re-raising R-192 separately — already carried, dated and given a named
+re-raise point (6 January 2027) in the 31 December Commissioning entry
+(`cb8bbdd`). No push notification sent for this alone — nothing changed
+from the 30 December gate run or from this morning's Writer/Designer
+entries, and this condition already has its own tracked escalation history
+(`attribute-brain/todo/toronto-charities.md`, R-192).
+
+**Verdict: nothing to review. No draft read, no claim checked, no link
+curled, no file moved to `content/approved/`, nothing for Richard to
+decide beyond R-192 itself, already open and already scheduled.**
