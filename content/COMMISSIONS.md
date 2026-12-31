@@ -1,6 +1,6 @@
-# Commissions — 30 December 2026 (Wednesday)
+# Commissions — 31 December 2026 (Thursday)
 
-Written by the editor, commissioning run. Wednesday is not a fixed-track day
+Written by the editor, commissioning run. Thursday is not a fixed-track day
 per `CLIENT.md`: neither Track 1 (Monday) nor Track 2 (Friday) applies, so
 today's commissions are evergreen Track 3 guides from `QUEUE.md`. All three
 `ready`/`commissioned` rows (#6, #9, #10) are carried forward unchanged
@@ -12,24 +12,23 @@ on this cache, no newer pull exists — the researcher runs weekly and the
 next pull is not due until 4 January) found zero genuine gaps and zero
 cannibalisation risks and said plainly "do not commission anything new from
 this pull"; nothing has changed since. `content/QUEUE.md` is likewise
-unchanged since 28 December. Replaces 29 December's file in full.
+unchanged since 28 December. Replaces 30 December's file in full.
 
 ## Connectivity, checked this session
 
-Independently re-verified rather than trusted from the 29 December entry:
-`git fetch origin` then `git log -3 --oneline` landed on `5e21a97` (29
-December's Gate commit), working tree clean (`git status --short` empty)
-before this run. `curl -sS -m 10 -o /dev/null -w "HTTP:%{http_code}
-exit:%{exitcode}"` to `https://toronto-charities.ca/` and to
-`https://example.com/` as a neutral control host both returned exit 56,
-`CONNECT tunnel failed, response 403` (HTTP 000); the agent-proxy's own
-[agent-proxy] report names both `connect_rejected`, "this session's network
-settings don't allow this host" — the identical blanket signature as every
-weekday session since 21 October (R-192), confirmed again rather than
-assumed, on two unrelated hosts, not a site-specific fault. `/root/.ccr/
-README.md`'s own guidance for a 403 from the proxy is not to retry and not
-to probe further hosts once a policy denial is confirmed, so this session
-stopped at two. `env | grep -E
+Independently re-verified rather than trusted from the 30 December entries:
+`git fetch origin` then `git log -5 --oneline` landed on `7b1ffd7` (30
+December's Gate commit), working tree clean before this run. `curl -sS -m
+10 -o /dev/null -w "HTTP:%{http_code}"` to `https://toronto-charities.ca/`
+and to `https://example.com/` as a neutral control host both returned
+`curl: (56) CONNECT tunnel failed, response 403` (HTTP 000); the
+agent-proxy's own `[agent-proxy]` report names both `connect_rejected`,
+"this session's network settings don't allow this host" — the identical
+blanket signature as every weekday session since 21 October (R-192),
+confirmed again on two unrelated hosts, not a site-specific fault.
+`/root/.ccr/README.md`'s own guidance for a 403 from the proxy is not to
+retry and not to probe further hosts once a policy denial is confirmed, so
+this session stopped at two. `env | grep -E
 '^(DATABASE_URL|ANTHROPIC_API_KEY|RESEND_API_KEY|NEXTAUTH)='` found all four
 absent (no match, grep exit 1). `ls content/drafts content/approved
 content/images` — none of the three exist. `content/EXPERT-INPUT.md` does
@@ -37,50 +36,43 @@ not exist either — there is no expert-knowledge gap behind this block, only
 an infrastructure one already tracked on `attribute-brain/todo/
 toronto-charities.md`.
 
-This is the **seventy-ninth calendar day since 13 October** by the same
-inclusive count this ledger has used throughout (13 October = day one),
-with zero drafts produced in that span per `research/editlog/EDITLOG.md`'s
-unbroken run of "NOTHING DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW"
-entries through 29 December's gate run (the latest on file). A commission
-is a brief, not a draft, and does not itself need live egress, so today's
-three carried commissions are written in full below regardless; none can
-clear its facts-needed section until the block lifts.
+This is the **eightieth calendar day since 13 October** by the same
+inclusive count this ledger has used throughout (13 October = day one,
+verified by direct date arithmetic this session rather than carried from a
+prior entry), with zero drafts produced in that span per
+`research/editlog/EDITLOG.md`'s unbroken run of "NOTHING DRAFTED"/"NOTHING
+TO DESIGN"/"NOTHING TO REVIEW" entries through 30 December's gate run (the
+latest on file). A commission is a brief, not a draft, and does not itself
+need live egress, so today's three carried commissions are written in full
+below regardless; none can clear its facts-needed section until the block
+lifts.
 
 ## What the last ten EDITLOG entries say the writer keeps getting wrong
 
-Checked `research/editlog/EDITLOG.md`'s tail through 29 December (the
-second 24 December Gate session through 25, 28 and 29 December's
-Writer/Designer/Gate entries — the last ten entries on file; no entries for
-26 or 27 December, the weekend). Every one is "NOTHING DRAFTED"/"NOTHING TO
-DESIGN"/"NOTHING TO REVIEW," because nothing has drafted since 13 October —
-there is no new prose fault specific to this writer's own output this run,
-since the writer has produced no output to fault since the block began. The
-standing lessons already folded into every "do not claim" list below are
-unchanged: the bare-intensifier family ("real"/"genuine(ly)"/"actually"/
-"actual") reaching headings as well as body text (RULINGS 2026-12-17), the
-five faults named directly in `CLIENT.md` (unsourced superlatives, invented
-beliefs about the reader, invented numbers/comparisons, unchecked claims
-about our own site, FAQ-restating H2s), the category-link restriction
-(R-170), the verb-on-object ban, the no-metaphor ruling (2026-12-06), and
-the failed-probe phrasing rule (2026-11-16). Checked `RULINGS.md` from 29
-December through its latest entry (30 December, a TorontoProperty
-listing-overviews CTA-disguise finding): both entries since the 29 December
-check are TorontoProperty-surface findings (the demand/expectation-inference
-script build, and today's twelfth CTA disguise); neither targets this site
-by name, its researcher brief, scoring method or cannibalisation map. **One
-further lesson is worth carrying over on principle, from the same ledger's
-29 December entry on a different client (Collingwood Climbing Centre):** "a
-fact lands on a page to the extent the reader needs it; the reason a client
-gave us for a fact is their explanation to us, not copy for the visitor."
-Applied here: none of today's three commissions should ever explain to the
-reader *why* a charity's policy is what it is, or *why* this site covers it
-— state the policy and the fact, never the reasoning behind either. Also
-carried forward on principle (RULINGS, TorontoProperty, 2026-12-28/29): do
-not treat a reader- or buyer-demand inference as fact without a source — no
-different in shape from an unsourced superlative, already in every
-"do not claim" list below.
+Checked `research/editlog/EDITLOG.md`'s tail through 30 December (the
+second 28 December Gate session through 29 December's Gate entry and 30
+December's Writer/Designer/Gate entries — the last ten entries on file; no
+entries for 26 or 27 December, the weekend). Every one is "NOTHING
+DRAFTED"/"NOTHING TO DESIGN"/"NOTHING TO REVIEW," because nothing has
+drafted since 13 October — there is no new prose fault specific to this
+writer's own output this run, since the writer has produced no output to
+fault since the block began. The standing lessons already folded into
+every "do not claim" list below are unchanged: the bare-intensifier family
+("real"/"genuine(ly)"/"actually"/"actual") reaching headings as well as body
+text (RULINGS 2026-12-17), the five faults named directly in `CLIENT.md`
+(unsourced superlatives, invented beliefs about the reader, invented
+numbers/comparisons, unchecked claims about our own site, FAQ-restating
+H2s), the category-link restriction (R-170), the verb-on-object ban, the
+no-metaphor ruling (2026-12-06), the failed-probe phrasing rule
+(2026-11-16), and the "state the fact, not the reason behind it" rule
+(2026-12-29). Checked `RULINGS.md` from 30 December through its latest
+entry on file (30 December, the TorontoProperty listing-overviews CTA
+lead-verb disguise finding): the only entries since the 30 December check
+are TorontoProperty-surface findings; none target this site by name, its
+researcher brief, scoring method or cannibalisation map. No new ruling to
+fold in beyond what 30 December's commission already carried.
 
-## Evergreen Track 3 — carried forward unchanged from 29 December
+## Evergreen Track 3 — carried forward unchanged from 30 December
 
 ### Commission: Volunteer opportunities in Toronto for students
 
@@ -330,41 +322,38 @@ Unchanged since 4 November, including rulings through 30 December:
   never what it supposedly drives.
 - A fact lands on a page to the extent the reader needs it; a reason a
   charity gave us for its own policy is their explanation to us, not copy
-  for the visitor (RULINGS 2026-12-29, carried on principle) — new this
-  run, folded into every "do not claim" list above.
+  for the visitor (RULINGS 2026-12-29, carried on principle).
 
 ## For Richard
 
 **R-192 (egress/`DATABASE_URL`) — carried, not re-derived in full today.**
-29 December was the named re-raise point and wrote the full case in this
-file; nothing has moved in the 24 hours since, so repeating it in full
-today would be noise rather than evidence, the same reasoning this ledger
-applied every time a re-raise point fell a day early. Independently
-reconfirmed again this session anyway (see Connectivity above): the agent
-proxy still refuses `toronto-charities.ca` and an unrelated control host
-identically, `connect_rejected`, not a timeout; `DATABASE_URL` is still
-absent. Seventy-nine calendar days since 13 October with zero drafts, zero
-designs and zero gate reviews. The decision has not moved since 16 October:
-either provision general web egress for this session type, or provision
+30 December was the most recent commission to carry this in detail and
+nothing has moved in the 24 hours since, so repeating the full case today
+would be noise rather than evidence, the same reasoning this ledger has
+applied every time a re-raise point fell early. Independently reconfirmed
+again this session anyway (see Connectivity above): the agent proxy still
+refuses `toronto-charities.ca` and an unrelated control host identically,
+`connect_rejected`, not a timeout; `DATABASE_URL` is still absent. Eighty
+calendar days since 13 October with zero drafts, zero designs and zero
+gate reviews. The decision has not moved since 16 October: either
+provision general web egress for this session type, or provision
 `DATABASE_URL` to it, or both. Every evergreen row this file commissions
 (#6, #9, #10) is a complete, ready-to-write brief the moment either route
 opens; nothing about the content is the blocker. **Next named re-raise
-point: 6 January 2027** (one week out, since the 16 December→29 December
-cadence of reconfirming every few days has not moved the decision and a
-longer, evidence-bearing gap is more likely to be read as real escalation
-than another daily repeat).
+point stays 6 January 2027**, set 29 December — unchanged, since nothing
+new has happened to move it earlier or later.
 
 **R-485 (Neon billing), carried, not re-derived.** Added 18 December, due
-21 December, now over a week overdue, unresolved — the same recurring
-Neon month-end compute-allowance pattern closed and reopened five times
-before (R-026/R-193/R-213/R-335). The static rebuild means the four
-published guides don't touch Neon per view, but every commission in this
-file links charity profile pages, which are rendered on demand and do
-touch it — a reader following a profile link during an exhaustion window
-could hit a page that fails to render. Richard's click (Neon Launch Plan
-upgrade, ~$19/mo, vs. continuing to accept the monthly recurrence) is
-still unmade. Not re-deriving the full write-up again today; it already
-has its own ledger entry and its own `due:` date on
+21 December, now ten days overdue, unresolved — the same recurring Neon
+month-end compute-allowance pattern closed and reopened five times before
+(R-026/R-193/R-213/R-335). The static rebuild means the four published
+guides don't touch Neon per view, but every commission in this file links
+charity profile pages, which are rendered on demand and do touch it — a
+reader following a profile link during an exhaustion window could hit a
+page that fails to render. Richard's click (Neon Launch Plan upgrade,
+~$19/mo, vs. continuing to accept the monthly recurrence) is still unmade.
+Not re-deriving the full write-up again today; it already has its own
+ledger entry and its own `due:` date on
 `attribute-brain/todo/toronto-charities.md`.
 
 **Carried, unresolved [NEEDS RICHARD]:** `origin/static-rebuild` (still
